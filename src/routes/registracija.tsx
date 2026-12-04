@@ -1,1 +1,5 @@
-aW1wb3J0IHsgY3JlYXRlRmlsZVJvdXRlIH0gZnJvbSAnQHRhbnN0YWNrL3JlYWN0LXJvdXRlcic7CmltcG9ydCB7IEF1dGhGb3JtIH0gZnJvbSAnQC9jb21wb25lbnRzL2xpYnJhcnkvYXV0aC1mb3JtJzsKaW1wb3J0IHsgbGlicmFyeUhlYWQgfSBmcm9tICdAL2xpYi9saWJyYXJ5LWhlYWQnOwpleHBvcnQgY29uc3QgUm91dGUgPSBjcmVhdGVGaWxlUm91dGUoJy9yZWdpc3RyYWNpamEnKSh7IGhlYWQ6ICgpID0+IGxpYnJhcnlIZWFkKCdSZWdpc3RyYWNpamEnLCAnS3JlaXJhanRlIGJpYmxpb3Rla2Fyc2tpIG5hbG9nIHphIHZsYXN0aXR1IGV2aWRlbmNpanUgxI1sYW5vdmEgaSBwb3pham1pY2EuJyksIGNvbXBvbmVudDogUmVnaXN0cmF0aW9uIH0pOwpmdW5jdGlvbiBSZWdpc3RyYXRpb24oKSB7IHJldHVybiA8QXV0aEZvcm0gcmVnaXN0cmF0aW9uIC8+OyB9Cg==
+import { createFileRoute } from '@tanstack/react-router';
+import { AuthForm } from '@/components/library/auth-form';
+import { libraryHead } from '@/lib/library-head';
+export const Route = createFileRoute('/registracija')({ head: () => libraryHead('Registracija', 'Kreirajte bibliotekarski nalog za vlastitu evidenciju članova i pozajmica.'), component: Registration });
+function Registration() { return <AuthForm registration />; }

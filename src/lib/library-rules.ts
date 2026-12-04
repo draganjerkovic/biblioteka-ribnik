@@ -1,1 +1,49 @@
-ZXhwb3J0IHR5cGUgTG9hblN0YXR1cyA9ICdhY3RpdmUnIHwgJ292ZXJkdWUnIHwgJ3JldHVybmVkJzsKZXhwb3J0IGNvbnN0IHN0YXR1c0xhYmVsczogUmVjb3JkPExvYW5TdGF0dXMsIHN0cmluZz4gPSB7IGFjdGl2ZTogJ0FrdGl2bmEnLCBvdmVyZHVlOiAnUm9rIHByZWtvcmHEjWVuJywgcmV0dXJuZWQ6ICdWcmHEh2VuYScgfTsKZXhwb3J0IGZ1bmN0aW9uIHNhcmFqZXZvVG9kYXkobm93ID0gbmV3IERhdGUoKSk6IHN0cmluZyB7CiAgY29uc3QgcGFydHMgPSBuZXcgSW50bC5EYXRlVGltZUZvcm1hdCgnZW4tQ0EnLCB7IHRpbWVab25lOiAnRXVyb3BlL1NhcmFqZXZvJywgeWVhcjogJ251bWVyaWMnLCBtb250aDogJzItZGlnaXQnLCBkYXk6ICcyLWRpZ2l0JyB9KS5mb3JtYXRUb1BhcnRzKG5vdyk7CiAgY29uc3QgZ2V0ID0gKHR5cGU6IHN0cmluZykgPT4gcGFydHMuZmluZChwID0+IHAudHlwZSA9PT0gdHlwZSk/LnZhbHVlID8/ICcnOwogIHJldHVybiBgJHtnZXQoJ3llYXInKX0tJHtnZXQoJ21vbnRoJyl9LSR7Z2V0KCdkYXknKX1gOwp9CmV4cG9ydCBmdW5jdGlvbiBsb2FuU3RhdHVzKGxvYW46IHsgcmV0dXJuZWRfYXQ6IHN0cmluZyB8IG51bGw7IGR1ZV9vbjogc3RyaW5nIH0sIHRvZGF5ID0gc2FyYWpldm9Ub2RheSgpKTogTG9hblN0YXR1cyB7CiAgaWYgKGxvYW4ucmV0dXJuZWRfYXQpIHJldHVybiAncmV0dXJuZWQnOwogIHJldHVybiBsb2FuLmR1ZV9vbiA8IHRvZGF5ID8gJ292ZXJkdWUnIDogJ2FjdGl2ZSc7Cn0KZXhwb3J0IGZ1bmN0aW9uIGZvcm1hdERhdGUodmFsdWU6IHN0cmluZyk6IHN0cmluZyB7CiAgY29uc3QgW3llYXIsIG1vbnRoLCBkYXldID0gdmFsdWUuc2xpY2UoMCwgMTApLnNwbGl0KCctJyk7CiAgcmV0dXJuIGAke2RheX0uJHttb250aH0uJHt5ZWFyfS5gOwp9CmV4cG9ydCBmdW5jdGlvbiBmb3JtYXRSZXR1cm5lZCh2YWx1ZTogc3RyaW5nKTogc3RyaW5nIHsKICByZXR1cm4gbmV3IEludGwuRGF0ZVRpbWVGb3JtYXQoJ3NyLUxhdG4tQkEnLCB7IHRpbWVab25lOiAnRXVyb3BlL1NhcmFqZXZvJywgZGF5OiAnMi1kaWdpdCcsIG1vbnRoOiAnMi1kaWdpdCcsIHllYXI6ICdudW1lcmljJywgaG91cjogJzItZGlnaXQnLCBtaW51dGU6ICcyLWRpZ2l0JyB9KS5mb3JtYXQobmV3IERhdGUodmFsdWUpKTsKfQpleHBvcnQgZnVuY3Rpb24gaXNDYWxlbmRhckRhdGUodmFsdWU6IHN0cmluZyk6IGJvb2xlYW4gewogIGlmICghL15cZHs0fS1cZHsyfS1cZHsyfSQvLnRlc3QodmFsdWUpKSByZXR1cm4gZmFsc2U7CiAgY29uc3QgZGF0ZSA9IG5ldyBEYXRlKGAke3ZhbHVlfVQxMjowMDowMFpgKTsKICByZXR1cm4gIU51bWJlci5pc05hTihkYXRlLmdldFRpbWUoKSkgJiYgZGF0ZS50b0lTT1N0cmluZygpLnNsaWNlKDAsIDEwKSA9PT0gdmFsdWU7Cn0KZXhwb3J0IGZ1bmN0aW9uIHZhbGlkYXRlTWVtYmVyKG5hbWU6IHN0cmluZyk6IHN0cmluZyB8IHVuZGVmaW5lZCB7CiAgY29uc3QgbGVuZ3RoID0gbmFtZS50cmltKCkubGVuZ3RoOwogIHJldHVybiBsZW5ndGggPCAyIHx8IGxlbmd0aCA+IDEwMCA/ICdJbWUgaSBwcmV6aW1lIG1vcmEgaW1hdGkgb2QgMiBkbyAxMDAgem5ha292YS4nIDogdW5kZWZpbmVkOwp9CmV4cG9ydCB0eXBlIExvYW5JbnB1dCA9IHsgbWVtYmVyX2lkOiBzdHJpbmc7IGJvb2tfdGl0bGU6IHN0cmluZzsgYXV0aG9yOiBzdHJpbmc7IGJvcnJvd2VkX29uOiBzdHJpbmc7IGR1ZV9vbjogc3RyaW5nIH07CmV4cG9ydCBmdW5jdGlvbiB2YWxpZGF0ZUxvYW4oaW5wdXQ6IExvYW5JbnB1dCk6IFBhcnRpYWw8UmVjb3JkPGtleW9mIExvYW5JbnB1dCwgc3RyaW5nPj4gewogIGNvbnN0IGVycm9yczogUGFydGlhbDxSZWNvcmQ8a2V5b2YgTG9hbklucHV0LCBzdHJpbmc+PiA9IHt9OwogIGlmICghL15bMC05YS1mXXs4fS1bMC05YS1mXXs0fS1bMC05YS1mXXs0fS1bMC05YS1mXXs0fS1bMC05YS1mXXsxMn0kL2kudGVzdChpbnB1dC5tZW1iZXJfaWQpKSBlcnJvcnMubWVtYmVyX2lkID0gJ0l6YWJlcml0ZSDEjWxhbmEgYmlibGlvdGVrZS4nOwogIGlmIChpbnB1dC5ib29rX3RpdGxlLnRyaW0oKS5sZW5ndGggPCAyIHx8IGlucHV0LmJvb2tfdGl0bGUudHJpbSgpLmxlbmd0aCA+IDE1MCkgZXJyb3JzLmJvb2tfdGl0bGUgPSAnTmFzbG92IG1vcmEgaW1hdGkgb2QgMiBkbyAxNTAgem5ha292YS4nOwogIGlmIChpbnB1dC5hdXRob3IudHJpbSgpLmxlbmd0aCA+IDEyMCkgZXJyb3JzLmF1dGhvciA9ICdBdXRvciBtb8W+ZSBpbWF0aSBuYWp2acWhZSAxMjAgem5ha292YS4nOwogIGlmICghaXNDYWxlbmRhckRhdGUoaW5wdXQuYm9ycm93ZWRfb24pKSBlcnJvcnMuYm9ycm93ZWRfb24gPSAnVW5lc2l0ZSBpc3ByYXZhbiBkYXR1bSBpemRhdmFuamEuJzsKICBpZiAoIWlzQ2FsZW5kYXJEYXRlKGlucHV0LmR1ZV9vbikpIGVycm9ycy5kdWVfb24gPSAnVW5lc2l0ZSBpc3ByYXZhbiByb2sgdnJhxIdhbmphLic7CiAgZWxzZSBpZiAoaXNDYWxlbmRhckRhdGUoaW5wdXQuYm9ycm93ZWRfb24pICYmIGlucHV0LmR1ZV9vbiA8IGlucHV0LmJvcnJvd2VkX29uKSBlcnJvcnMuZHVlX29uID0gJ1JvayB2cmHEh2FuamEgbmUgbW/FvmUgYml0aSBwcmlqZSBkYXR1bWEgaXpkYXZhbmphLic7CiAgcmV0dXJuIGVycm9yczsKfQpleHBvcnQgZnVuY3Rpb24gbWVtYmVyUGF5bG9hZChmdWxsX25hbWU6IHN0cmluZywgdXNlcklkOiBzdHJpbmcpIHsgcmV0dXJuIHsgdXNlcl9pZDogdXNlcklkLCBmdWxsX25hbWU6IGZ1bGxfbmFtZS50cmltKCkgfTsgfQpleHBvcnQgZnVuY3Rpb24gbG9hblBheWxvYWQoaW5wdXQ6IExvYW5JbnB1dCwgdXNlcklkOiBzdHJpbmcpIHsgcmV0dXJuIHsgdXNlcl9pZDogdXNlcklkLCBtZW1iZXJfaWQ6IGlucHV0Lm1lbWJlcl9pZCwgYm9va190aXRsZTogaW5wdXQuYm9va190aXRsZS50cmltKCksIGF1dGhvcjogaW5wdXQuYXV0aG9yLnRyaW0oKSB8fCBudWxsLCBib3Jyb3dlZF9vbjogaW5wdXQuYm9ycm93ZWRfb24sIGR1ZV9vbjogaW5wdXQuZHVlX29uIH07IH0KZXhwb3J0IGZ1bmN0aW9uIGNvbmZpcm1lZFdyaXRlKHJvd3M6IHVua25vd25bXSB8IG51bGwpOiBib29sZWFuIHsgcmV0dXJuIHJvd3M/Lmxlbmd0aCA9PT0gMTsgfQpleHBvcnQgY29uc3QgY29uZmlybWVkUmV0dXJuID0gY29uZmlybWVkV3JpdGU7CmV4cG9ydCBmdW5jdGlvbiBwcm9maWxlUGF5bG9hZCh1c2VySWQ6IHN0cmluZywgZGlzcGxheU5hbWU6IHN0cmluZykgeyByZXR1cm4geyBpZDogdXNlcklkLCBkaXNwbGF5X25hbWU6IGRpc3BsYXlOYW1lLnRyaW0oKSB9OyB9CmV4cG9ydCBmdW5jdGlvbiB2YWxpZGF0ZVJlZ2lzdHJhdGlvblBhc3N3b3JkKHBhc3N3b3JkOiBzdHJpbmcsIGNvbmZpcm1hdGlvbjogc3RyaW5nKTogeyBwYXNzd29yZD86IHN0cmluZzsgY29uZmlybWF0aW9uPzogc3RyaW5nIH0gewogIHJldHVybiB7CiAgICAuLi4ocGFzc3dvcmQubGVuZ3RoIDwgOCA/IHsgcGFzc3dvcmQ6ICdMb3ppbmthIG1vcmEgaW1hdGkgbmFqbWFuamUgOCB6bmFrb3ZhLicgfSA6IHt9KSwKICAgIC4uLihjb25maXJtYXRpb24gIT09IHBhc3N3b3JkID8geyBjb25maXJtYXRpb246ICdMb3ppbmtlIHNlIG5lIHBvZHVkYXJhanUuJyB9IDoge30pLAogIH07Cn0K
+export type LoanStatus = 'active' | 'overdue' | 'returned';
+export const statusLabels: Record<LoanStatus, string> = { active: 'Aktivna', overdue: 'Rok prekoračen', returned: 'Vraćena' };
+export function sarajevoToday(now = new Date()): string {
+  const parts = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Sarajevo', year: 'numeric', month: '2-digit', day: '2-digit' }).formatToParts(now);
+  const get = (type: string) => parts.find(p => p.type === type)?.value ?? '';
+  return `${get('year')}-${get('month')}-${get('day')}`;
+}
+export function loanStatus(loan: { returned_at: string | null; due_on: string }, today = sarajevoToday()): LoanStatus {
+  if (loan.returned_at) return 'returned';
+  return loan.due_on < today ? 'overdue' : 'active';
+}
+export function formatDate(value: string): string {
+  const [year, month, day] = value.slice(0, 10).split('-');
+  return `${day}.${month}.${year}.`;
+}
+export function formatReturned(value: string): string {
+  return new Intl.DateTimeFormat('sr-Latn-BA', { timeZone: 'Europe/Sarajevo', day: '2-digit', month: '2-digit', year: 'numeric', hour: '2-digit', minute: '2-digit' }).format(new Date(value));
+}
+export function isCalendarDate(value: string): boolean {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(value)) return false;
+  const date = new Date(`${value}T12:00:00Z`);
+  return !Number.isNaN(date.getTime()) && date.toISOString().slice(0, 10) === value;
+}
+export function validateMember(name: string): string | undefined {
+  const length = name.trim().length;
+  return length < 2 || length > 100 ? 'Ime i prezime mora imati od 2 do 100 znakova.' : undefined;
+}
+export type LoanInput = { member_id: string; book_title: string; author: string; borrowed_on: string; due_on: string };
+export function validateLoan(input: LoanInput): Partial<Record<keyof LoanInput, string>> {
+  const errors: Partial<Record<keyof LoanInput, string>> = {};
+  if (!/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(input.member_id)) errors.member_id = 'Izaberite člana biblioteke.';
+  if (input.book_title.trim().length < 2 || input.book_title.trim().length > 150) errors.book_title = 'Naslov mora imati od 2 do 150 znakova.';
+  if (input.author.trim().length > 120) errors.author = 'Autor može imati najviše 120 znakova.';
+  if (!isCalendarDate(input.borrowed_on)) errors.borrowed_on = 'Unesite ispravan datum izdavanja.';
+  if (!isCalendarDate(input.due_on)) errors.due_on = 'Unesite ispravan rok vraćanja.';
+  else if (isCalendarDate(input.borrowed_on) && input.due_on < input.borrowed_on) errors.due_on = 'Rok vraćanja ne može biti prije datuma izdavanja.';
+  return errors;
+}
+export function memberPayload(full_name: string, userId: string) { return { user_id: userId, full_name: full_name.trim() }; }
+export function loanPayload(input: LoanInput, userId: string) { return { user_id: userId, member_id: input.member_id, book_title: input.book_title.trim(), author: input.author.trim() || null, borrowed_on: input.borrowed_on, due_on: input.due_on }; }
+export function confirmedWrite(rows: unknown[] | null): boolean { return rows?.length === 1; }
+export const confirmedReturn = confirmedWrite;
+export function profilePayload(userId: string, displayName: string) { return { id: userId, display_name: displayName.trim() }; }
+export function validateRegistrationPassword(password: string, confirmation: string): { password?: string; confirmation?: string } {
+  return {
+    ...(password.length < 8 ? { password: 'Lozinka mora imati najmanje 8 znakova.' } : {}),
+    ...(confirmation !== password ? { confirmation: 'Lozinke se ne podudaraju.' } : {}),
+  };
+}

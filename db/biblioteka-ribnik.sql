@@ -1,1 +1,156 @@
-LS0gQmlibGlvdGVrYSBSaWJuaWs6IHBva3JlbnV0aSB1IFNRTCBFZGl0b3J1IElTS0xKVcSMSVZPIHByb2pla3RhIGh4cHBmZ3ZqbmxwZmVjY3ZkeGhxLgotLSBTa3JpcHRhIHNlIHNtaWplIHBva3JlbnV0aSBwb25vdm86IHN2YWtpIGJsb2sgcmFkaSBzYW1vIGthZCBuZcWhdG8gbmVkb3N0YWplLgotLSBQb3N0b2plxIdlIHRhYmVsZSwga29sb25lLCBwb2RhY2ksIHByaXZpbGVnaWplIGkgcG9saXRpa2Ugc2UgTkUgbWlqZW5qYWp1LgpCRUdJTjsKCi0tIDEpIMSMTEFOT1ZJIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQpETyAkc2V0dXAkCkJFR0lOCiAgSUYgdG9fcmVnY2xhc3MoJ3B1YmxpYy5tZW1iZXJzJykgSVMgTlVMTCBUSEVOCiAgICBDUkVBVEUgVEFCTEUgcHVibGljLm1lbWJlcnMgKAogICAgICBpZCB1dWlkIFBSSU1BUlkgS0VZIERFRkFVTFQgZ2VuX3JhbmRvbV91dWlkKCksCiAgICAgIHVzZXJfaWQgdXVpZCBOT1QgTlVMTCBERUZBVUxUIGF1dGgudWlkKCkgUkVGRVJFTkNFUyBhdXRoLnVzZXJzKGlkKSwKICAgICAgZnVsbF9uYW1lIHRleHQgTk9UIE5VTEwgQ0hFQ0sgKGNoYXJfbGVuZ3RoKGJ0cmltKGZ1bGxfbmFtZSkpIEJFVFdFRU4gMiBBTkQgMTAwKSwKICAgICAgY3JlYXRlZF9hdCB0aW1lc3RhbXB0eiBOT1QgTlVMTCBERUZBVUxUIG5vdygpLAogICAgICBVTklRVUUgKGlkLCB1c2VyX2lkKQogICAgKTsKICAgIEdSQU5UIFNFTEVDVCwgSU5TRVJUIE9OIHB1YmxpYy5tZW1iZXJzIFRPIGF1dGhlbnRpY2F0ZWQ7CiAgICBHUkFOVCBBTEwgT04gcHVibGljLm1lbWJlcnMgVE8gc2VydmljZV9yb2xlOwogICAgQUxURVIgVEFCTEUgcHVibGljLm1lbWJlcnMgRU5BQkxFIFJPVyBMRVZFTCBTRUNVUklUWTsKICAgIENSRUFURSBQT0xJQ1kgbWVtYmVyc19vd25lcl9yZWFkIE9OIHB1YmxpYy5tZW1iZXJzIEZPUiBTRUxFQ1QgVE8gYXV0aGVudGljYXRlZCBVU0lORyAoKFNFTEVDVCBhdXRoLnVpZCgpKSA9IHVzZXJfaWQpOwogICAgQ1JFQVRFIFBPTElDWSBtZW1iZXJzX293bmVyX2luc2VydCBPTiBwdWJsaWMubWVtYmVycyBGT1IgSU5TRVJUIFRPIGF1dGhlbnRpY2F0ZWQgV0lUSCBDSEVDSyAoKFNFTEVDVCBhdXRoLnVpZCgpKSA9IHVzZXJfaWQpOwogICAgQ1JFQVRFIElOREVYIG1lbWJlcnNfdXNlcl9pZF9pZHggT04gcHVibGljLm1lbWJlcnModXNlcl9pZCk7CiAgICBSQUlTRSBOT1RJQ0UgJ1RhYmVsYSBtZW1iZXJzIGplIGtyZWlyYW5hLic7CiAgRUxTRQogICAgUkFJU0UgTk9USUNFICdUYWJlbGEgbWVtYmVycyBwb3N0b2ppOyBuaWplIGl6bWlqZW5qZW5hLic7CiAgRU5EIElGOwpFTkQgJHNldHVwJDsKCi0tIDIpIFBPWkFKTUlDRSAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCkRPICRzZXR1cCQKQkVHSU4KICBJRiB0b19yZWdjbGFzcygncHVibGljLmxvYW5zJykgSVMgTlVMTCBUSEVOCiAgICBDUkVBVEUgVEFCTEUgcHVibGljLmxvYW5zICgKICAgICAgaWQgdXVpZCBQUklNQVJZIEtFWSBERUZBVUxUIGdlbl9yYW5kb21fdXVpZCgpLAogICAgICB1c2VyX2lkIHV1aWQgTk9UIE5VTEwgREVGQVVMVCBhdXRoLnVpZCgpIFJFRkVSRU5DRVMgYXV0aC51c2VycyhpZCksCiAgICAgIG1lbWJlcl9pZCB1dWlkIE5PVCBOVUxMLAogICAgICBib29rX3RpdGxlIHRleHQgTk9UIE5VTEwgQ0hFQ0sgKGNoYXJfbGVuZ3RoKGJ0cmltKGJvb2tfdGl0bGUpKSBCRVRXRUVOIDIgQU5EIDE1MCksCiAgICAgIGF1dGhvciB0ZXh0IENIRUNLIChhdXRob3IgSVMgTlVMTCBPUiBjaGFyX2xlbmd0aChhdXRob3IpIDw9IDEyMCksCiAgICAgIGJvcnJvd2VkX29uIGRhdGUgTk9UIE5VTEwsCiAgICAgIGR1ZV9vbiBkYXRlIE5PVCBOVUxMIENIRUNLIChkdWVfb24gPj0gYm9ycm93ZWRfb24pLAogICAgICByZXR1cm5lZF9hdCB0aW1lc3RhbXB0eiBERUZBVUxUIE5VTEwsCiAgICAgIGNyZWF0ZWRfYXQgdGltZXN0YW1wdHogTk9UIE5VTEwgREVGQVVMVCBub3coKSwKICAgICAgRk9SRUlHTiBLRVkgKG1lbWJlcl9pZCwgdXNlcl9pZCkgUkVGRVJFTkNFUyBwdWJsaWMubWVtYmVycyhpZCwgdXNlcl9pZCkKICAgICk7CiAgICBHUkFOVCBTRUxFQ1QsIElOU0VSVCBPTiBwdWJsaWMubG9hbnMgVE8gYXV0aGVudGljYXRlZDsKICAgIEdSQU5UIFVQREFURSAocmV0dXJuZWRfYXQpIE9OIHB1YmxpYy5sb2FucyBUTyBhdXRoZW50aWNhdGVkOwogICAgR1JBTlQgQUxMIE9OIHB1YmxpYy5sb2FucyBUTyBzZXJ2aWNlX3JvbGU7CiAgICBBTFRFUiBUQUJMRSBwdWJsaWMubG9hbnMgRU5BQkxFIFJPVyBMRVZFTCBTRUNVUklUWTsKICAgIENSRUFURSBQT0xJQ1kgbG9hbnNfb3duZXJfcmVhZCBPTiBwdWJsaWMubG9hbnMgRk9SIFNFTEVDVCBUTyBhdXRoZW50aWNhdGVkIFVTSU5HICgoU0VMRUNUIGF1dGgudWlkKCkpID0gdXNlcl9pZCk7CiAgICBDUkVBVEUgUE9MSUNZIGxvYW5zX293bmVyX2luc2VydCBPTiBwdWJsaWMubG9hbnMgRk9SIElOU0VSVCBUTyBhdXRoZW50aWNhdGVkIFdJVEggQ0hFQ0sgKChTRUxFQ1QgYXV0aC51aWQoKSkgPSB1c2VyX2lkIEFORCByZXR1cm5lZF9hdCBJUyBOVUxMKTsKICAgIENSRUFURSBQT0xJQ1kgbG9hbnNfb3duZXJfcmV0dXJuIE9OIHB1YmxpYy5sb2FucyBGT1IgVVBEQVRFIFRPIGF1dGhlbnRpY2F0ZWQgVVNJTkcgKChTRUxFQ1QgYXV0aC51aWQoKSkgPSB1c2VyX2lkIEFORCByZXR1cm5lZF9hdCBJUyBOVUxMKSBXSVRIIENIRUNLICgoU0VMRUNUIGF1dGgudWlkKCkpID0gdXNlcl9pZCBBTkQgcmV0dXJuZWRfYXQgSVMgTk9UIE5VTEwpOwogICAgQ1JFQVRFIElOREVYIGxvYW5zX3VzZXJfaWRfaWR4IE9OIHB1YmxpYy5sb2Fucyh1c2VyX2lkKTsKICAgIENSRUFURSBJTkRFWCBsb2Fuc19tZW1iZXJfdXNlcl9pZHggT04gcHVibGljLmxvYW5zKG1lbWJlcl9pZCwgdXNlcl9pZCk7CiAgICAtLSBDb2x1bW4gZ3JhbnRzIGZvcmJpZCBlZGl0aW5nIG90aGVyIGZpZWxkczsgdHJpZ2dlciBlbmZvcmNlcyB0aGUgb25lLXdheSB0cmFuc2l0aW9uCiAgICAtLSBldmVuIGlmIHByaXZpbGVnZXMgYXJlIHdpZGVuZWQgbGF0ZXIuIE5ldmVyIHJlcGxhY2VzIGFuIGV4aXN0aW5nIGZ1bmN0aW9uLgogICAgRVhFQ1VURSAkZGRsJAogICAgICBDUkVBVEUgRlVOQ1RJT04gcHVibGljLnJpYm5pa192YWxpZGF0ZV9yZXR1cm5fdjEoKSBSRVRVUk5TIHRyaWdnZXIgTEFOR1VBR0UgcGxwZ3NxbCBTRVQgc2VhcmNoX3BhdGggPSBwdWJsaWMgQVMgJGJvZHkkCiAgICAgIEJFR0lOCiAgICAgICAgSUYgT0xELnJldHVybmVkX2F0IElTIE5PVCBOVUxMIE9SIE5FVy5yZXR1cm5lZF9hdCBJUyBOVUxMIE9SCiAgICAgICAgICAodG9fanNvbmIoTkVXKSAtICdyZXR1cm5lZF9hdCcpIElTIERJU1RJTkNUIEZST00gKHRvX2pzb25iKE9MRCkgLSAncmV0dXJuZWRfYXQnKSBUSEVOCiAgICAgICAgICBSQUlTRSBFWENFUFRJT04gJ0RvenZvbGplbm8gamUgc2FtbyBwcnZvIGV2aWRlbnRpcmFuamUgdnJhxIdhbmphIGtuamlnZS4nOwogICAgICAgIEVORCBJRjsKICAgICAgICBSRVRVUk4gTkVXOwogICAgICBFTkQgJGJvZHkkOwogICAgJGRkbCQ7CiAgICBDUkVBVEUgVFJJR0dFUiByaWJuaWtfcmV0dXJuX29uY2UgQkVGT1JFIFVQREFURSBPTiBwdWJsaWMubG9hbnMgRk9SIEVBQ0ggUk9XIEVYRUNVVEUgRlVOQ1RJT04gcHVibGljLnJpYm5pa192YWxpZGF0ZV9yZXR1cm5fdjEoKTsKICAgIFJBSVNFIE5PVElDRSAnVGFiZWxhIGxvYW5zIGplIGtyZWlyYW5hLic7CiAgRUxTRQogICAgUkFJU0UgTk9USUNFICdUYWJlbGEgbG9hbnMgcG9zdG9qaTsgbmlqZSBpem1pamVuamVuYS4nOwogIEVORCBJRjsKRU5EICRzZXR1cCQ7CgotLSAzKSBQUklWQVROSSBQUk9GSUxJIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQotLSBQcm9maWwgc2Uga3JlaXJhIGF1dG9tYXRza2kgcHJpIHJlZ2lzdHJhY2lqaSBrYWQgamUgdG8gZG96dm9samVubywgYSBpbmHEjWUKLS0gcHJpIHBydm9tIMSNdXZhbmp1IHN0cmFuaWNlIOKAnk1vaiBwcm9maWzigJwuIFpib2cgdG9nYSB1bG9nYSB1IFNRTCBFZGl0b3J1IG5lCi0tIG1vcmEgYml0aSB2bGFzbmlrIHRhYmVsZSBhdXRoLnVzZXJzIGRhIGJpIHByaXByZW1hIGJpbGEgemF2csWhZW5hLgpETyAkc2V0dXAkCkJFR0lOCiAgSUYgdG9fcmVnY2xhc3MoJ3B1YmxpYy5wcm9maWxlcycpIElTIE5VTEwgVEhFTgogICAgQ1JFQVRFIFRBQkxFIHB1YmxpYy5wcm9maWxlcyAoCiAgICAgIGlkIHV1aWQgUFJJTUFSWSBLRVkgUkVGRVJFTkNFUyBhdXRoLnVzZXJzKGlkKSBPTiBERUxFVEUgQ0FTQ0FERSwKICAgICAgZGlzcGxheV9uYW1lIHRleHQgQ0hFQ0sgKGRpc3BsYXlfbmFtZSBJUyBOVUxMIE9SIGNoYXJfbGVuZ3RoKGJ0cmltKGRpc3BsYXlfbmFtZSkpIEJFVFdFRU4gMiBBTkQgMTAwKSwKICAgICAgY3JlYXRlZF9hdCB0aW1lc3RhbXB0eiBOT1QgTlVMTCBERUZBVUxUIG5vdygpCiAgICApOwogICAgUkFJU0UgTk9USUNFICdUYWJlbGEgcHJvZmlsZXMgamUga3JlaXJhbmEuJzsKICBFTFNFCiAgICBSQUlTRSBOT1RJQ0UgJ1RhYmVsYSBwcm9maWxlcyBwb3N0b2ppOyBkb3B1bmp1anUgc2Ugc2FtbyBkb3p2b2xlIGkgcG9saXRpa2UuJzsKICBFTkQgSUY7CgogIEdSQU5UIFNFTEVDVCBPTiBwdWJsaWMucHJvZmlsZXMgVE8gYXV0aGVudGljYXRlZDsKICBHUkFOVCBJTlNFUlQgKGlkLCBkaXNwbGF5X25hbWUpIE9OIHB1YmxpYy5wcm9maWxlcyBUTyBhdXRoZW50aWNhdGVkOwogIEdSQU5UIFVQREFURSAoZGlzcGxheV9uYW1lKSBPTiBwdWJsaWMucHJvZmlsZXMgVE8gYXV0aGVudGljYXRlZDsKICBHUkFOVCBBTEwgT04gcHVibGljLnByb2ZpbGVzIFRPIHNlcnZpY2Vfcm9sZTsKICBBTFRFUiBUQUJMRSBwdWJsaWMucHJvZmlsZXMgRU5BQkxFIFJPVyBMRVZFTCBTRUNVUklUWTsKCiAgSUYgTk9UIEVYSVNUUyAoU0VMRUNUIDEgRlJPTSBwZ19wb2xpY2llcyBXSEVSRSBzY2hlbWFuYW1lID0gJ3B1YmxpYycgQU5EIHRhYmxlbmFtZSA9ICdwcm9maWxlcycgQU5EIHBvbGljeW5hbWUgPSAncHJvZmlsZXNfb3duZXJfcmVhZCcpIFRIRU4KICAgIENSRUFURSBQT0xJQ1kgcHJvZmlsZXNfb3duZXJfcmVhZCBPTiBwdWJsaWMucHJvZmlsZXMgRk9SIFNFTEVDVCBUTyBhdXRoZW50aWNhdGVkIFVTSU5HICgoU0VMRUNUIGF1dGgudWlkKCkpID0gaWQpOwogIEVORCBJRjsKICBJRiBOT1QgRVhJU1RTIChTRUxFQ1QgMSBGUk9NIHBnX3BvbGljaWVzIFdIRVJFIHNjaGVtYW5hbWUgPSAncHVibGljJyBBTkQgdGFibGVuYW1lID0gJ3Byb2ZpbGVzJyBBTkQgcG9saWN5bmFtZSA9ICdwcm9maWxlc19vd25lcl9pbnNlcnQnKSBUSEVOCiAgICBDUkVBVEUgUE9MSUNZIHByb2ZpbGVzX293bmVyX2luc2VydCBPTiBwdWJsaWMucHJvZmlsZXMgRk9SIElOU0VSVCBUTyBhdXRoZW50aWNhdGVkIFdJVEggQ0hFQ0sgKChTRUxFQ1QgYXV0aC51aWQoKSkgPSBpZCk7CiAgRU5EIElGOwogIElGIE5PVCBFWElTVFMgKFNFTEVDVCAxIEZST00gcGdfcG9saWNpZXMgV0hFUkUgc2NoZW1hbmFtZSA9ICdwdWJsaWMnIEFORCB0YWJsZW5hbWUgPSAncHJvZmlsZXMnIEFORCBwb2xpY3luYW1lID0gJ3Byb2ZpbGVzX293bmVyX3VwZGF0ZScpIFRIRU4KICAgIENSRUFURSBQT0xJQ1kgcHJvZmlsZXNfb3duZXJfdXBkYXRlIE9OIHB1YmxpYy5wcm9maWxlcyBGT1IgVVBEQVRFIFRPIGF1dGhlbnRpY2F0ZWQgVVNJTkcgKChTRUxFQ1QgYXV0aC51aWQoKSkgPSBpZCkgV0lUSCBDSEVDSyAoKFNFTEVDVCBhdXRoLnVpZCgpKSA9IGlkKTsKICBFTkQgSUY7CgogIC0tIEF1dG9tYXRpemFjaWphIHByaSByZWdpc3RyYWNpamk6IHByb2JhIHNlLCBhbGkgbmUgcHJla2lkYSBwcmlwcmVtdSBiYXplLgogIElGIE5PVCBFWElTVFMgKFNFTEVDVCAxIEZST00gcGdfdHJpZ2dlciBXSEVSRSB0Z25hbWUgPSAncmlibmlrX3Byb2ZpbGVfb25fc2lnbnVwJyBBTkQgdGdyZWxpZCA9ICdhdXRoLnVzZXJzJzo6cmVnY2xhc3MpIFRIRU4KICAgIEJFR0lOCiAgICAgIEVYRUNVVEUgJGRkbCQKICAgICAgICBDUkVBVEUgRlVOQ1RJT04gcHVibGljLnJpYm5pa19jcmVhdGVfcHJvZmlsZV92MSgpIFJFVFVSTlMgdHJpZ2dlciBMQU5HVUFHRSBwbHBnc3FsIFNFQ1VSSVRZIERFRklORVIgU0VUIHNlYXJjaF9wYXRoID0gcHVibGljIEFTICRib2R5JAogICAgICAgIERFQ0xBUkUgY2xlYW5fbmFtZSB0ZXh0OwogICAgICAgIEJFR0lOCiAgICAgICAgICBjbGVhbl9uYW1lIDo9IGJ0cmltKE5FVy5yYXdfdXNlcl9tZXRhX2RhdGEtPj4nZGlzcGxheV9uYW1lJyk7CiAgICAgICAgICBJRiBjaGFyX2xlbmd0aChjbGVhbl9uYW1lKSBOT1QgQkVUV0VFTiAyIEFORCAxMDAgVEhFTiBjbGVhbl9uYW1lIDo9IE5VTEw7IEVORCBJRjsKICAgICAgICAgIElOU0VSVCBJTlRPIHB1YmxpYy5wcm9maWxlcyhpZCwgZGlzcGxheV9uYW1lKSBWQUxVRVMgKE5FVy5pZCwgY2xlYW5fbmFtZSk7CiAgICAgICAgICBSRVRVUk4gTkVXOwogICAgICAgIEVORCAkYm9keSQ7CiAgICAgICRkZGwkOwogICAgICBSRVZPS0UgRVhFQ1VURSBPTiBGVU5DVElPTiBwdWJsaWMucmlibmlrX2NyZWF0ZV9wcm9maWxlX3YxKCkgRlJPTSBQVUJMSUMsIGFub24sIGF1dGhlbnRpY2F0ZWQ7CiAgICAgIENSRUFURSBUUklHR0VSIHJpYm5pa19wcm9maWxlX29uX3NpZ251cCBBRlRFUiBJTlNFUlQgT04gYXV0aC51c2VycyBGT1IgRUFDSCBST1cgRVhFQ1VURSBGVU5DVElPTiBwdWJsaWMucmlibmlrX2NyZWF0ZV9wcm9maWxlX3YxKCk7CiAgICAgIFJBSVNFIE5PVElDRSAnQXV0b21hdHNrbyBrcmVpcmFuamUgcHJvZmlsYSBwcmkgcmVnaXN0cmFjaWppIGplIHVrbGp1xI1lbm8uJzsKICAgIEVYQ0VQVElPTiBXSEVOIE9USEVSUyBUSEVOCiAgICAgIFJBSVNFIFdBUk5JTkcgJ0F1dG9tYXRza28ga3JlaXJhbmplIHByb2ZpbGEgcHJpIHJlZ2lzdHJhY2lqaSBuaWplIGJpbG8gbW9ndWNlIChyYXpsb2c6ICUpLiBQcm9maWwgc2Uga3JlaXJhIHByaSBwcnZvbSDEjXV2YW5qdSBzdHJhbmljZSBNb2ogcHJvZmlsLicsIFNRTEVSUk07CiAgICBFTkQ7CiAgRU5EIElGOwoKICAtLSBEb3B1bmEgcG9zdG9qZcSHaWggbmFsb2dhOiBwb3N0b2plxIdpIHJlZG92aSBzZSBuZSBkaXJhanUuCiAgQkVHSU4KICAgIElOU0VSVCBJTlRPIHB1YmxpYy5wcm9maWxlcyhpZCwgZGlzcGxheV9uYW1lKQogICAgICBTRUxFQ1QgdS5pZCwKICAgICAgICAgICAgIENBU0UgV0hFTiBjaGFyX2xlbmd0aChidHJpbSh1LnJhd191c2VyX21ldGFfZGF0YS0+PidkaXNwbGF5X25hbWUnKSkgQkVUV0VFTiAyIEFORCAxMDAKICAgICAgICAgICAgICAgICAgVEhFTiBidHJpbSh1LnJhd191c2VyX21ldGFfZGF0YS0+PidkaXNwbGF5X25hbWUnKSBFTFNFIE5VTEwgRU5ECiAgICAgIEZST00gYXV0aC51c2VycyB1CiAgICAgIE9OIENPTkZMSUNUIChpZCkgRE8gTk9USElORzsKICAgIFJBSVNFIE5PVElDRSAnUG9zdG9qZcSHaSBuYWxvemkgc3UgZG9wdW5qZW5pIHByb2ZpbGltYSBiZXogaXptamVuZSBwb3N0b2plxIdpaCByZWRvdmEuJzsKICBFWENFUFRJT04gV0hFTiBPVEhFUlMgVEhFTgogICAgUkFJU0UgV0FSTklORyAnRG9wdW5hIHByb2ZpbGEgemEgcG9zdG9qZcSHZSBuYWxvZ2UgbmlqZSB1c3BqZWxhIChyYXpsb2c6ICUpLicsIFNRTEVSUk07CiAgRU5EOwpFTkQgJHNldHVwJDsKQ09NTUlUOwoKLS0gT3N2amXFvmF2YW5qZSBEYXRhIEFQSSDFoWVtZSBuYWtvbiBpem1qZW5hLgpOT1RJRlkgcGdyc3QsICdyZWxvYWQgc2NoZW1hJzsKCi0tIERpamFnbm9zdGlrYSAoc2FtbyDEjWl0YW5qZSk6IHJlenVsdGF0IG1vcmEgcG9rYXphdGkgcHJvZmlsZXMgc2EgdHJpIHBvbGl0aWtlLgpTRUxFQ1QgdGFibGVfbmFtZSwgY29sdW1uX25hbWUsIGRhdGFfdHlwZSwgY29sdW1uX2RlZmF1bHQgRlJPTSBpbmZvcm1hdGlvbl9zY2hlbWEuY29sdW1ucwpXSEVSRSB0YWJsZV9zY2hlbWEgPSAncHVibGljJyBBTkQgdGFibGVfbmFtZSBJTiAoJ21lbWJlcnMnLCdsb2FucycsJ3Byb2ZpbGVzJykgT1JERVIgQlkgdGFibGVfbmFtZSwgb3JkaW5hbF9wb3NpdGlvbjsKU0VMRUNUIHRhYmxlbmFtZSwgcG9saWN5bmFtZSwgcm9sZXMsIGNtZCwgcXVhbCwgd2l0aF9jaGVjayBGUk9NIHBnX3BvbGljaWVzCldIRVJFIHNjaGVtYW5hbWUgPSAncHVibGljJyBBTkQgdGFibGVuYW1lIElOICgnbWVtYmVycycsJ2xvYW5zJywncHJvZmlsZXMnKSBPUkRFUiBCWSB0YWJsZW5hbWUsIHBvbGljeW5hbWU7ClNFTEVDVCB0YWJsZV9uYW1lLCBncmFudGVlLCBwcml2aWxlZ2VfdHlwZSBGUk9NIGluZm9ybWF0aW9uX3NjaGVtYS5yb2xlX3RhYmxlX2dyYW50cwpXSEVSRSB0YWJsZV9zY2hlbWEgPSAncHVibGljJyBBTkQgdGFibGVfbmFtZSBJTiAoJ21lbWJlcnMnLCdsb2FucycsJ3Byb2ZpbGVzJykgT1JERVIgQlkgdGFibGVfbmFtZSwgZ3JhbnRlZTsKU0VMRUNUIHRhYmxlX25hbWUsIGNvbHVtbl9uYW1lLCBncmFudGVlLCBwcml2aWxlZ2VfdHlwZSBGUk9NIGluZm9ybWF0aW9uX3NjaGVtYS5jb2x1bW5fcHJpdmlsZWdlcwpXSEVSRSB0YWJsZV9zY2hlbWEgPSAncHVibGljJyBBTkQgdGFibGVfbmFtZSBJTiAoJ21lbWJlcnMnLCdsb2FucycsJ3Byb2ZpbGVzJykgT1JERVIgQlkgdGFibGVfbmFtZSwgY29sdW1uX25hbWUsIGdyYW50ZWU7ClNFTEVDVCAoU0VMRUNUIGNvdW50KCopIEZST00gcGdfcG9saWNpZXMgV0hFUkUgc2NoZW1hbmFtZT0ncHVibGljJyBBTkQgdGFibGVuYW1lPSdwcm9maWxlcycpIEFTIHByb2ZpbGVfcG9saWNpZXMsCiAgICAgICAoU0VMRUNUIGNvdW50KCopIEZST00gcGdfdHJpZ2dlciBXSEVSRSB0Z25hbWU9J3JpYm5pa19wcm9maWxlX29uX3NpZ251cCcgQU5EIHRncmVsaWQ9J2F1dGgudXNlcnMnOjpyZWdjbGFzcykgQVMgc2lnbnVwX3RyaWdnZXIsCiAgICAgICAoU0VMRUNUIGNvdW50KCopIEZST00gcHVibGljLnByb2ZpbGVzKSBBUyBwcm9maWxlX3Jvd3M7Cg==
+-- Biblioteka Ribnik: pokrenuti u SQL Editoru ISKLJUČIVO projekta hxppfgvjnlpfeccvdxhq.
+-- Skripta se smije pokrenuti ponovo: svaki blok radi samo kad nešto nedostaje.
+-- Postojeće tabele, kolone, podaci, privilegije i politike se NE mijenjaju.
+BEGIN;
+
+-- 1) ČLANOVI ---------------------------------------------------------------
+DO $setup$
+BEGIN
+  IF to_regclass('public.members') IS NULL THEN
+    CREATE TABLE public.members (
+      id uuid PRIMARY KEY DEFAULT gen_random_uuid(),
+      user_id uuid NOT NULL DEFAULT auth.uid() REFERENCES auth.users(id),
+      full_name text NOT NULL CHECK (char_length(btrim(full_name)) BETWEEN 2 AND 100),
+      created_at timestamptz NOT NULL DEFAULT now(),
+      UNIQUE (id, user_id)
+    );
+    GRANT SELECT, INSERT ON public.members TO authenticated;
+    GRANT ALL ON public.members TO service_role;
+    ALTER TABLE public.members ENABLE ROW LEVEL SECURITY;
+    CREATE POLICY members_owner_read ON public.members FOR SELECT TO authenticated USING ((SELECT auth.uid()) = user_id);
+    CREATE POLICY members_owner_insert ON public.members FOR INSERT TO authenticated WITH CHECK ((SELECT auth.uid()) = user_id);
+    CREATE INDEX members_user_id_idx ON public.members(user_id);
+    RAISE NOTICE 'Tabela members je kreirana.';
+  ELSE
+    RAISE NOTICE 'Tabela members postoji; nije izmijenjena.';
+  END IF;
+END $setup$;
+
+-- 2) POZAJMICE -------------------------------------------------------------
+DO $setup$
+BEGIN
+  IF to_regclass('public.loans') IS NULL THEN
+    CREATE TABLE public.loans (
+      id uuid PRIMARY KEY DEFAULT gen_random_uuid(),
+      user_id uuid NOT NULL DEFAULT auth.uid() REFERENCES auth.users(id),
+      member_id uuid NOT NULL,
+      book_title text NOT NULL CHECK (char_length(btrim(book_title)) BETWEEN 2 AND 150),
+      author text CHECK (author IS NULL OR char_length(author) <= 120),
+      borrowed_on date NOT NULL,
+      due_on date NOT NULL CHECK (due_on >= borrowed_on),
+      returned_at timestamptz DEFAULT NULL,
+      created_at timestamptz NOT NULL DEFAULT now(),
+      FOREIGN KEY (member_id, user_id) REFERENCES public.members(id, user_id)
+    );
+    GRANT SELECT, INSERT ON public.loans TO authenticated;
+    GRANT UPDATE (returned_at) ON public.loans TO authenticated;
+    GRANT ALL ON public.loans TO service_role;
+    ALTER TABLE public.loans ENABLE ROW LEVEL SECURITY;
+    CREATE POLICY loans_owner_read ON public.loans FOR SELECT TO authenticated USING ((SELECT auth.uid()) = user_id);
+    CREATE POLICY loans_owner_insert ON public.loans FOR INSERT TO authenticated WITH CHECK ((SELECT auth.uid()) = user_id AND returned_at IS NULL);
+    CREATE POLICY loans_owner_return ON public.loans FOR UPDATE TO authenticated USING ((SELECT auth.uid()) = user_id AND returned_at IS NULL) WITH CHECK ((SELECT auth.uid()) = user_id AND returned_at IS NOT NULL);
+    CREATE INDEX loans_user_id_idx ON public.loans(user_id);
+    CREATE INDEX loans_member_user_idx ON public.loans(member_id, user_id);
+    -- Column grants forbid editing other fields; trigger enforces the one-way transition
+    -- even if privileges are widened later. Never replaces an existing function.
+    EXECUTE $ddl$
+      CREATE FUNCTION public.ribnik_validate_return_v1() RETURNS trigger LANGUAGE plpgsql SET search_path = public AS $body$
+      BEGIN
+        IF OLD.returned_at IS NOT NULL OR NEW.returned_at IS NULL OR
+          (to_jsonb(NEW) - 'returned_at') IS DISTINCT FROM (to_jsonb(OLD) - 'returned_at') THEN
+          RAISE EXCEPTION 'Dozvoljeno je samo prvo evidentiranje vraćanja knjige.';
+        END IF;
+        RETURN NEW;
+      END $body$;
+    $ddl$;
+    CREATE TRIGGER ribnik_return_once BEFORE UPDATE ON public.loans FOR EACH ROW EXECUTE FUNCTION public.ribnik_validate_return_v1();
+    RAISE NOTICE 'Tabela loans je kreirana.';
+  ELSE
+    RAISE NOTICE 'Tabela loans postoji; nije izmijenjena.';
+  END IF;
+END $setup$;
+
+-- 3) PRIVATNI PROFILI ------------------------------------------------------
+-- Profil se kreira automatski pri registraciji kad je to dozvoljeno, a inače
+-- pri prvom čuvanju stranice „Moj profil“. Zbog toga uloga u SQL Editoru ne
+-- mora biti vlasnik tabele auth.users da bi priprema bila završena.
+DO $setup$
+BEGIN
+  IF to_regclass('public.profiles') IS NULL THEN
+    CREATE TABLE public.profiles (
+      id uuid PRIMARY KEY REFERENCES auth.users(id) ON DELETE CASCADE,
+      display_name text CHECK (display_name IS NULL OR char_length(btrim(display_name)) BETWEEN 2 AND 100),
+      created_at timestamptz NOT NULL DEFAULT now()
+    );
+    RAISE NOTICE 'Tabela profiles je kreirana.';
+  ELSE
+    RAISE NOTICE 'Tabela profiles postoji; dopunjuju se samo dozvole i politike.';
+  END IF;
+
+  GRANT SELECT ON public.profiles TO authenticated;
+  GRANT INSERT (id, display_name) ON public.profiles TO authenticated;
+  GRANT UPDATE (display_name) ON public.profiles TO authenticated;
+  GRANT ALL ON public.profiles TO service_role;
+  ALTER TABLE public.profiles ENABLE ROW LEVEL SECURITY;
+
+  IF NOT EXISTS (SELECT 1 FROM pg_policies WHERE schemaname = 'public' AND tablename = 'profiles' AND policyname = 'profiles_owner_read') THEN
+    CREATE POLICY profiles_owner_read ON public.profiles FOR SELECT TO authenticated USING ((SELECT auth.uid()) = id);
+  END IF;
+  IF NOT EXISTS (SELECT 1 FROM pg_policies WHERE schemaname = 'public' AND tablename = 'profiles' AND policyname = 'profiles_owner_insert') THEN
+    CREATE POLICY profiles_owner_insert ON public.profiles FOR INSERT TO authenticated WITH CHECK ((SELECT auth.uid()) = id);
+  END IF;
+  IF NOT EXISTS (SELECT 1 FROM pg_policies WHERE schemaname = 'public' AND tablename = 'profiles' AND policyname = 'profiles_owner_update') THEN
+    CREATE POLICY profiles_owner_update ON public.profiles FOR UPDATE TO authenticated USING ((SELECT auth.uid()) = id) WITH CHECK ((SELECT auth.uid()) = id);
+  END IF;
+
+  -- Automatizacija pri registraciji: proba se, ali ne prekida pripremu baze.
+  IF NOT EXISTS (SELECT 1 FROM pg_trigger WHERE tgname = 'ribnik_profile_on_signup' AND tgrelid = 'auth.users'::regclass) THEN
+    BEGIN
+      EXECUTE $ddl$
+        CREATE FUNCTION public.ribnik_create_profile_v1() RETURNS trigger LANGUAGE plpgsql SECURITY DEFINER SET search_path = public AS $body$
+        DECLARE clean_name text;
+        BEGIN
+          clean_name := btrim(NEW.raw_user_meta_data->>'display_name');
+          IF char_length(clean_name) NOT BETWEEN 2 AND 100 THEN clean_name := NULL; END IF;
+          INSERT INTO public.profiles(id, display_name) VALUES (NEW.id, clean_name);
+          RETURN NEW;
+        END $body$;
+      $ddl$;
+      REVOKE EXECUTE ON FUNCTION public.ribnik_create_profile_v1() FROM PUBLIC, anon, authenticated;
+      CREATE TRIGGER ribnik_profile_on_signup AFTER INSERT ON auth.users FOR EACH ROW EXECUTE FUNCTION public.ribnik_create_profile_v1();
+      RAISE NOTICE 'Automatsko kreiranje profila pri registraciji je uključeno.';
+    EXCEPTION WHEN OTHERS THEN
+      RAISE WARNING 'Automatsko kreiranje profila pri registraciji nije bilo moguce (razlog: %). Profil se kreira pri prvom čuvanju stranice Moj profil.', SQLERRM;
+    END;
+  END IF;
+
+  -- Dopuna postojećih naloga: postojeći redovi se ne diraju.
+  BEGIN
+    INSERT INTO public.profiles(id, display_name)
+      SELECT u.id,
+             CASE WHEN char_length(btrim(u.raw_user_meta_data->>'display_name')) BETWEEN 2 AND 100
+                  THEN btrim(u.raw_user_meta_data->>'display_name') ELSE NULL END
+      FROM auth.users u
+      ON CONFLICT (id) DO NOTHING;
+    RAISE NOTICE 'Postojeći nalozi su dopunjeni profilima bez izmjene postojećih redova.';
+  EXCEPTION WHEN OTHERS THEN
+    RAISE WARNING 'Dopuna profila za postojeće naloge nije uspjela (razlog: %).', SQLERRM;
+  END;
+END $setup$;
+COMMIT;
+
+-- Osvježavanje Data API šeme nakon izmjena.
+NOTIFY pgrst, 'reload schema';
+
+-- Dijagnostika (samo čitanje): rezultat mora pokazati profiles sa tri politike.
+SELECT table_name, column_name, data_type, column_default FROM information_schema.columns
+WHERE table_schema = 'public' AND table_name IN ('members','loans','profiles') ORDER BY table_name, ordinal_position;
+SELECT tablename, policyname, roles, cmd, qual, with_check FROM pg_policies
+WHERE schemaname = 'public' AND tablename IN ('members','loans','profiles') ORDER BY tablename, policyname;
+SELECT table_name, grantee, privilege_type FROM information_schema.role_table_grants
+WHERE table_schema = 'public' AND table_name IN ('members','loans','profiles') ORDER BY table_name, grantee;
+SELECT table_name, column_name, grantee, privilege_type FROM information_schema.column_privileges
+WHERE table_schema = 'public' AND table_name IN ('members','loans','profiles') ORDER BY table_name, column_name, grantee;
+SELECT (SELECT count(*) FROM pg_policies WHERE schemaname='public' AND tablename='profiles') AS profile_policies,
+       (SELECT count(*) FROM pg_trigger WHERE tgname='ribnik_profile_on_signup' AND tgrelid='auth.users'::regclass) AS signup_trigger,
+       (SELECT count(*) FROM public.profiles) AS profile_rows;

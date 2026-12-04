@@ -1,1 +1,270 @@
-LyogZXNsaW50LWRpc2FibGUgKi8KCi8vIEB0cy1ub2NoZWNrCgovLyBub2luc3BlY3Rpb24gSlNVbnVzZWRHbG9iYWxTeW1ib2xzCgovLyBUaGlzIGZpbGUgd2FzIGF1dG9tYXRpY2FsbHkgZ2VuZXJhdGVkIGJ5IFRhblN0YWNrIFJvdXRlci4KLy8gWW91IHNob3VsZCBOT1QgbWFrZSBhbnkgY2hhbmdlcyBpbiB0aGlzIGZpbGUgYXMgaXQgd2lsbCBiZSBvdmVyd3JpdHRlbi4KLy8gQWRkaXRpb25hbGx5LCB5b3Ugc2hvdWxkIGFsc28gZXhjbHVkZSB0aGlzIGZpbGUgZnJvbSB5b3VyIGxpbnRlciBhbmQvb3IgZm9ybWF0dGVyIHRvIHByZXZlbnQgaXQgZnJvbSBiZWluZyBjaGVja2VkIG9yIG1vZGlmaWVkLgoKaW1wb3J0IHsgUm91dGUgYXMgcm9vdFJvdXRlSW1wb3J0IH0gZnJvbSAnLi9yb3V0ZXMvX19yb290JwppbXBvcnQgeyBSb3V0ZSBhcyBJbmRleFJvdXRlSW1wb3J0IH0gZnJvbSAnLi9yb3V0ZXMvaW5kZXgnCmltcG9ydCB7IFJvdXRlIGFzIEF1dGhlbnRpY2F0ZWRSb3V0ZVJvdXRlSW1wb3J0IH0gZnJvbSAnLi9yb3V0ZXMvX2F1dGhlbnRpY2F0ZWQvcm91dGUnCmltcG9ydCB7IFJvdXRlIGFzIFByaWphdmFSb3V0ZUltcG9ydCB9IGZyb20gJy4vcm91dGVzL3ByaWphdmEnCmltcG9ydCB7IFJvdXRlIGFzIFJlZ2lzdHJhY2lqYVJvdXRlSW1wb3J0IH0gZnJvbSAnLi9yb3V0ZXMvcmVnaXN0cmFjaWphJwppbXBvcnQgeyBSb3V0ZSBhcyBBdXRoZW50aWNhdGVkUHJvZmlsUm91dGVJbXBvcnQgfSBmcm9tICcuL3JvdXRlcy9fYXV0aGVudGljYXRlZC9wcm9maWwnCmltcG9ydCB7IFJvdXRlIGFzIEF1dGhlbnRpY2F0ZWRDbGFub3ZpSW5kZXhSb3V0ZUltcG9ydCB9IGZyb20gJy4vcm91dGVzL19hdXRoZW50aWNhdGVkL2NsYW5vdmkuaW5kZXgnCmltcG9ydCB7IFJvdXRlIGFzIEF1dGhlbnRpY2F0ZWRDbGFub3ZpSWRSb3V0ZUltcG9ydCB9IGZyb20gJy4vcm91dGVzL19hdXRoZW50aWNhdGVkL2NsYW5vdmkuJGlkJwppbXBvcnQgeyBSb3V0ZSBhcyBBdXRoZW50aWNhdGVkQ2xhbm92aU5vdmlSb3V0ZUltcG9ydCB9IGZyb20gJy4vcm91dGVzL19hdXRoZW50aWNhdGVkL2NsYW5vdmkubm92aScKaW1wb3J0IHsgUm91dGUgYXMgQXV0aGVudGljYXRlZFBvemFqbWljZUluZGV4Um91dGVJbXBvcnQgfSBmcm9tICcuL3JvdXRlcy9fYXV0aGVudGljYXRlZC9wb3pham1pY2UuaW5kZXgnCmltcG9ydCB7IFJvdXRlIGFzIEF1dGhlbnRpY2F0ZWRQb3pham1pY2VOb3ZhUm91dGVJbXBvcnQgfSBmcm9tICcuL3JvdXRlcy9fYXV0aGVudGljYXRlZC9wb3pham1pY2Uubm92YScKCmNvbnN0IEluZGV4Um91dGUgPSBJbmRleFJvdXRlSW1wb3J0LnVwZGF0ZSh7CiAgaWQ6ICcvJywKICBwYXRoOiAnLycsCiAgZ2V0UGFyZW50Um91dGU6ICgpID0+IHJvb3RSb3V0ZUltcG9ydCwKfSBhcyBhbnkpCmNvbnN0IEF1dGhlbnRpY2F0ZWRSb3V0ZVJvdXRlID0gQXV0aGVudGljYXRlZFJvdXRlUm91dGVJbXBvcnQudXBkYXRlKHsKICBpZDogJy9fYXV0aGVudGljYXRlZCcsCiAgZ2V0UGFyZW50Um91dGU6ICgpID0+IHJvb3RSb3V0ZUltcG9ydCwKfSBhcyBhbnkpCmNvbnN0IFByaWphdmFSb3V0ZSA9IFByaWphdmFSb3V0ZUltcG9ydC51cGRhdGUoewogIGlkOiAnL3ByaWphdmEnLAogIHBhdGg6ICcvcHJpamF2YScsCiAgZ2V0UGFyZW50Um91dGU6ICgpID0+IHJvb3RSb3V0ZUltcG9ydCwKfSBhcyBhbnkpCmNvbnN0IFJlZ2lzdHJhY2lqYVJvdXRlID0gUmVnaXN0cmFjaWphUm91dGVJbXBvcnQudXBkYXRlKHsKICBpZDogJy9yZWdpc3RyYWNpamEnLAogIHBhdGg6ICcvcmVnaXN0cmFjaWphJywKICBnZXRQYXJlbnRSb3V0ZTogKCkgPT4gcm9vdFJvdXRlSW1wb3J0LAp9IGFzIGFueSkKY29uc3QgQXV0aGVudGljYXRlZFByb2ZpbFJvdXRlID0gQXV0aGVudGljYXRlZFByb2ZpbFJvdXRlSW1wb3J0LnVwZGF0ZSh7CiAgaWQ6ICcvcHJvZmlsJywKICBwYXRoOiAnL3Byb2ZpbCcsCiAgZ2V0UGFyZW50Um91dGU6ICgpID0+IEF1dGhlbnRpY2F0ZWRSb3V0ZVJvdXRlLAp9IGFzIGFueSkKY29uc3QgQXV0aGVudGljYXRlZENsYW5vdmlJbmRleFJvdXRlID0KICBBdXRoZW50aWNhdGVkQ2xhbm92aUluZGV4Um91dGVJbXBvcnQudXBkYXRlKHsKICAgIGlkOiAnL2NsYW5vdmkvJywKICAgIHBhdGg6ICcvY2xhbm92aS8nLAogICAgZ2V0UGFyZW50Um91dGU6ICgpID0+IEF1dGhlbnRpY2F0ZWRSb3V0ZVJvdXRlLAogIH0gYXMgYW55KQpjb25zdCBBdXRoZW50aWNhdGVkQ2xhbm92aUlkUm91dGUgPSBBdXRoZW50aWNhdGVkQ2xhbm92aUlkUm91dGVJbXBvcnQudXBkYXRlKHsKICBpZDogJy9jbGFub3ZpLyRpZCcsCiAgcGF0aDogJy9jbGFub3ZpLyRpZCcsCiAgZ2V0UGFyZW50Um91dGU6ICgpID0+IEF1dGhlbnRpY2F0ZWRSb3V0ZVJvdXRlLAp9IGFzIGFueSkKY29uc3QgQXV0aGVudGljYXRlZENsYW5vdmlOb3ZpUm91dGUgPQogIEF1dGhlbnRpY2F0ZWRDbGFub3ZpTm92aVJvdXRlSW1wb3J0LnVwZGF0ZSh7CiAgICBpZDogJy9jbGFub3ZpL25vdmknLAogICAgcGF0aDogJy9jbGFub3ZpL25vdmknLAogICAgZ2V0UGFyZW50Um91dGU6ICgpID0+IEF1dGhlbnRpY2F0ZWRSb3V0ZVJvdXRlLAogIH0gYXMgYW55KQpjb25zdCBBdXRoZW50aWNhdGVkUG96YWptaWNlSW5kZXhSb3V0ZSA9CiAgQXV0aGVudGljYXRlZFBvemFqbWljZUluZGV4Um91dGVJbXBvcnQudXBkYXRlKHsKICAgIGlkOiAnL3BvemFqbWljZS8nLAogICAgcGF0aDogJy9wb3pham1pY2UvJywKICAgIGdldFBhcmVudFJvdXRlOiAoKSA9PiBBdXRoZW50aWNhdGVkUm91dGVSb3V0ZSwKICB9IGFzIGFueSkKY29uc3QgQXV0aGVudGljYXRlZFBvemFqbWljZU5vdmFSb3V0ZSA9CiAgQXV0aGVudGljYXRlZFBvemFqbWljZU5vdmFSb3V0ZUltcG9ydC51cGRhdGUoewogICAgaWQ6ICcvcG96YWptaWNlL25vdmEnLAogICAgcGF0aDogJy9wb3pham1pY2Uvbm92YScsCiAgICBnZXRQYXJlbnRSb3V0ZTogKCkgPT4gQXV0aGVudGljYXRlZFJvdXRlUm91dGUsCiAgfSBhcyBhbnkpCgpleHBvcnQgaW50ZXJmYWNlIEZpbGVSb3V0ZXNCeUZ1bGxQYXRoIHsKICAnLyc6IHR5cGVvZiBJbmRleFJvdXRlCiAgJy9wcmlqYXZhJzogdHlwZW9mIFByaWphdmFSb3V0ZQogICcvcmVnaXN0cmFjaWphJzogdHlwZW9mIFJlZ2lzdHJhY2lqYVJvdXRlCiAgJy9wcm9maWwnOiB0eXBlb2YgQXV0aGVudGljYXRlZFByb2ZpbFJvdXRlCiAgJy9jbGFub3ZpLyRpZCc6IHR5cGVvZiBBdXRoZW50aWNhdGVkQ2xhbm92aUlkUm91dGUKICAnL2NsYW5vdmkvbm92aSc6IHR5cGVvZiBBdXRoZW50aWNhdGVkQ2xhbm92aU5vdmlSb3V0ZQogICcvcG96YWptaWNlL25vdmEnOiB0eXBlb2YgQXV0aGVudGljYXRlZFBvemFqbWljZU5vdmFSb3V0ZQogICcvY2xhbm92aS8nOiB0eXBlb2YgQXV0aGVudGljYXRlZENsYW5vdmlJbmRleFJvdXRlCiAgJy9wb3pham1pY2UvJzogdHlwZW9mIEF1dGhlbnRpY2F0ZWRQb3pham1pY2VJbmRleFJvdXRlCn0KZXhwb3J0IGludGVyZmFjZSBGaWxlUm91dGVzQnlUbyB7CiAgJy8nOiB0eXBlb2YgSW5kZXhSb3V0ZQogICcvcHJpamF2YSc6IHR5cGVvZiBQcmlqYXZhUm91dGUKICAnL3JlZ2lzdHJhY2lqYSc6IHR5cGVvZiBSZWdpc3RyYWNpamFSb3V0ZQogICcvcHJvZmlsJzogdHlwZW9mIEF1dGhlbnRpY2F0ZWRQcm9maWxSb3V0ZQogICcvY2xhbm92aS8kaWQnOiB0eXBlb2YgQXV0aGVudGljYXRlZENsYW5vdmlJZFJvdXRlCiAgJy9jbGFub3ZpL25vdmknOiB0eXBlb2YgQXV0aGVudGljYXRlZENsYW5vdmlOb3ZpUm91dGUKICAnL3BvemFqbWljZS9ub3ZhJzogdHlwZW9mIEF1dGhlbnRpY2F0ZWRQb3pham1pY2VOb3ZhUm91dGUKICAnL2NsYW5vdmknOiB0eXBlb2YgQXV0aGVudGljYXRlZENsYW5vdmlJbmRleFJvdXRlCiAgJy9wb3pham1pY2UnOiB0eXBlb2YgQXV0aGVudGljYXRlZFBvemFqbWljZUluZGV4Um91dGUKfQpleHBvcnQgaW50ZXJmYWNlIEZpbGVSb3V0ZXNCeUlkIHsKICBfX3Jvb3RfXzogdHlwZW9mIHJvb3RSb3V0ZUltcG9ydAogICcvJzogdHlwZW9mIEluZGV4Um91dGUKICAnL19hdXRoZW50aWNhdGVkJzogdHlwZW9mIEF1dGhlbnRpY2F0ZWRSb3V0ZVJvdXRlV2l0aENoaWxkcmVuCiAgJy9wcmlqYXZhJzogdHlwZW9mIFByaWphdmFSb3V0ZQogICcvcmVnaXN0cmFjaWphJzogdHlwZW9mIFJlZ2lzdHJhY2lqYVJvdXRlCiAgJy9fYXV0aGVudGljYXRlZC9wcm9maWwnOiB0eXBlb2YgQXV0aGVudGljYXRlZFByb2ZpbFJvdXRlCiAgJy9fYXV0aGVudGljYXRlZC9jbGFub3ZpLyRpZCc6IHR5cGVvZiBBdXRoZW50aWNhdGVkQ2xhbm92aUlkUm91dGUKICAnL19hdXRoZW50aWNhdGVkL2NsYW5vdmkvbm92aSc6IHR5cGVvZiBBdXRoZW50aWNhdGVkQ2xhbm92aU5vdmlSb3V0ZQogICcvX2F1dGhlbnRpY2F0ZWQvcG96YWptaWNlL25vdmEnOiB0eXBlb2YgQXV0aGVudGljYXRlZFBvemFqbWljZU5vdmFSb3V0ZQogICcvX2F1dGhlbnRpY2F0ZWQvY2xhbm92aS8nOiB0eXBlb2YgQXV0aGVudGljYXRlZENsYW5vdmlJbmRleFJvdXRlCiAgJy9fYXV0aGVudGljYXRlZC9wb3pham1pY2UvJzogdHlwZW9mIEF1dGhlbnRpY2F0ZWRQb3pham1pY2VJbmRleFJvdXRlCn0KZXhwb3J0IGludGVyZmFjZSBGaWxlUm91dGVUeXBlcyB7CiAgZmlsZVJvdXRlc0J5RnVsbFBhdGg6IEZpbGVSb3V0ZXNCeUZ1bGxQYXRoCiAgZnVsbFBhdGhzOgogICAgfCAnLycKICAgIHwgJy9wcmlqYXZhJwogICAgfCAnL3JlZ2lzdHJhY2lqYScKICAgIHwgJy9wcm9maWwnCiAgICB8ICcvY2xhbm92aS8kaWQnCiAgICB8ICcvY2xhbm92aS9ub3ZpJwogICAgfCAnL3BvemFqbWljZS9ub3ZhJwogICAgfCAnL2NsYW5vdmkvJwogICAgfCAnL3BvemFqbWljZS8nCiAgZmlsZVJvdXRlc0J5VG86IEZpbGVSb3V0ZXNCeVRvCiAgdG86CiAgICB8ICcvJwogICAgfCAnL3ByaWphdmEnCiAgICB8ICcvcmVnaXN0cmFjaWphJwogICAgfCAnL3Byb2ZpbCcKICAgIHwgJy9jbGFub3ZpLyRpZCcKICAgIHwgJy9jbGFub3ZpL25vdmknCiAgICB8ICcvcG96YWptaWNlL25vdmEnCiAgICB8ICcvY2xhbm92aScKICAgIHwgJy9wb3pham1pY2UnCiAgaWQ6CiAgICB8ICdfX3Jvb3RfXycKICAgIHwgJy8nCiAgICB8ICcvX2F1dGhlbnRpY2F0ZWQnCiAgICB8ICcvcHJpamF2YScKICAgIHwgJy9yZWdpc3RyYWNpamEnCiAgICB8ICcvX2F1dGhlbnRpY2F0ZWQvcHJvZmlsJwogICAgfCAnL19hdXRoZW50aWNhdGVkL2NsYW5vdmkvJGlkJwogICAgfCAnL19hdXRoZW50aWNhdGVkL2NsYW5vdmkvbm92aScKICAgIHwgJy9fYXV0aGVudGljYXRlZC9wb3pham1pY2Uvbm92YScKICAgIHwgJy9fYXV0aGVudGljYXRlZC9jbGFub3ZpLycKICAgIHwgJy9fYXV0aGVudGljYXRlZC9wb3pham1pY2UvJwogIGZpbGVSb3V0ZXNCeUlkOiBGaWxlUm91dGVzQnlJZAp9CmV4cG9ydCBpbnRlcmZhY2UgUm9vdFJvdXRlQ2hpbGRyZW4gewogIEluZGV4Um91dGU6IHR5cGVvZiBJbmRleFJvdXRlCiAgQXV0aGVudGljYXRlZFJvdXRlUm91dGU6IHR5cGVvZiBBdXRoZW50aWNhdGVkUm91dGVSb3V0ZVdpdGhDaGlsZHJlbgogIFByaWphdmFSb3V0ZTogdHlwZW9mIFByaWphdmFSb3V0ZQogIFJlZ2lzdHJhY2lqYVJvdXRlOiB0eXBlb2YgUmVnaXN0cmFjaWphUm91dGUKfQoKZGVjbGFyZSBtb2R1bGUgJ0B0YW5zdGFjay9yZWFjdC1yb3V0ZXInIHsKICBpbnRlcmZhY2UgRmlsZVJvdXRlc0J5UGF0aCB7CiAgICAnLyc6IHsKICAgICAgaWQ6ICcvJwogICAgICBwYXRoOiAnLycKICAgICAgZnVsbFBhdGg6ICcvJwogICAgICBwcmVMb2FkZXJSb3V0ZTogdHlwZW9mIEluZGV4Um91dGVJbXBvcnQKICAgICAgcGFyZW50Um91dGU6IHR5cGVvZiByb290Um91dGVJbXBvcnQKICAgIH0KICAgICcvX2F1dGhlbnRpY2F0ZWQnOiB7CiAgICAgIGlkOiAnL19hdXRoZW50aWNhdGVkJwogICAgICBwYXRoOiAnJwogICAgICBmdWxsUGF0aDogJy8nCiAgICAgIHByZUxvYWRlclJvdXRlOiB0eXBlb2YgQXV0aGVudGljYXRlZFJvdXRlUm91dGVJbXBvcnQKICAgICAgcGFyZW50Um91dGU6IHR5cGVvZiByb290Um91dGVJbXBvcnQKICAgIH0KICAgICcvcHJpamF2YSc6IHsKICAgICAgaWQ6ICcvcHJpamF2YScKICAgICAgcGF0aDogJy9wcmlqYXZhJwogICAgICBmdWxsUGF0aDogJy9wcmlqYXZhJwogICAgICBwcmVMb2FkZXJSb3V0ZTogdHlwZW9mIFByaWphdmFSb3V0ZUltcG9ydAogICAgICBwYXJlbnRSb3V0ZTogdHlwZW9mIHJvb3RSb3V0ZUltcG9ydAogICAgfQogICAgJy9yZWdpc3RyYWNpamEnOiB7CiAgICAgIGlkOiAnL3JlZ2lzdHJhY2lqYScKICAgICAgcGF0aDogJy9yZWdpc3RyYWNpamEnCiAgICAgIGZ1bGxQYXRoOiAnL3JlZ2lzdHJhY2lqYScKICAgICAgcHJlTG9hZGVyUm91dGU6IHR5cGVvZiBSZWdpc3RyYWNpamFSb3V0ZUltcG9ydAogICAgICBwYXJlbnRSb3V0ZTogdHlwZW9mIHJvb3RSb3V0ZUltcG9ydAogICAgfQogICAgJy9fYXV0aGVudGljYXRlZC9wcm9maWwnOiB7CiAgICAgIGlkOiAnL19hdXRoZW50aWNhdGVkL3Byb2ZpbCcKICAgICAgcGF0aDogJy9wcm9maWwnCiAgICAgIGZ1bGxQYXRoOiAnL3Byb2ZpbCcKICAgICAgcHJlTG9hZGVyUm91dGU6IHR5cGVvZiBBdXRoZW50aWNhdGVkUHJvZmlsUm91dGVJbXBvcnQKICAgICAgcGFyZW50Um91dGU6IHR5cGVvZiBBdXRoZW50aWNhdGVkUm91dGVSb3V0ZQogICAgfQogICAgJy9fYXV0aGVudGljYXRlZC9jbGFub3ZpLyc6IHsKICAgICAgaWQ6ICcvX2F1dGhlbnRpY2F0ZWQvY2xhbm92aS8nCiAgICAgIHBhdGg6ICcvY2xhbm92aScKICAgICAgZnVsbFBhdGg6ICcvY2xhbm92aS8nCiAgICAgIHByZUxvYWRlclJvdXRlOiB0eXBlb2YgQXV0aGVudGljYXRlZENsYW5vdmlJbmRleFJvdXRlSW1wb3J0CiAgICAgIHBhcmVudFJvdXRlOiB0eXBlb2YgQXV0aGVudGljYXRlZFJvdXRlUm91dGUKICAgIH0KICAgICcvX2F1dGhlbnRpY2F0ZWQvY2xhbm92aS8kaWQnOiB7CiAgICAgIGlkOiAnL19hdXRoZW50aWNhdGVkL2NsYW5vdmkvJGlkJwogICAgICBwYXRoOiAnL2NsYW5vdmkvJGlkJwogICAgICBmdWxsUGF0aDogJy9jbGFub3ZpLyRpZCcKICAgICAgcHJlTG9hZGVyUm91dGU6IHR5cGVvZiBBdXRoZW50aWNhdGVkQ2xhbm92aUlkUm91dGVJbXBvcnQKICAgICAgcGFyZW50Um91dGU6IHR5cGVvZiBBdXRoZW50aWNhdGVkUm91dGVSb3V0ZQogICAgfQogICAgJy9fYXV0aGVudGljYXRlZC9jbGFub3ZpL25vdmknOiB7CiAgICAgIGlkOiAnL19hdXRoZW50aWNhdGVkL2NsYW5vdmkvbm92aScKICAgICAgcGF0aDogJy9jbGFub3ZpL25vdmknCiAgICAgIGZ1bGxQYXRoOiAnL2NsYW5vdmkvbm92aScKICAgICAgcHJlTG9hZGVyUm91dGU6IHR5cGVvZiBBdXRoZW50aWNhdGVkQ2xhbm92aU5vdmlSb3V0ZUltcG9ydAogICAgICBwYXJlbnRSb3V0ZTogdHlwZW9mIEF1dGhlbnRpY2F0ZWRSb3V0ZVJvdXRlCiAgICB9CiAgICAnL19hdXRoZW50aWNhdGVkL3BvemFqbWljZS8nOiB7CiAgICAgIGlkOiAnL19hdXRoZW50aWNhdGVkL3BvemFqbWljZS8nCiAgICAgIHBhdGg6ICcvcG96YWptaWNlJwogICAgICBmdWxsUGF0aDogJy9wb3pham1pY2UvJwogICAgICBwcmVMb2FkZXJSb3V0ZTogdHlwZW9mIEF1dGhlbnRpY2F0ZWRQb3pham1pY2VJbmRleFJvdXRlSW1wb3J0CiAgICAgIHBhcmVudFJvdXRlOiB0eXBlb2YgQXV0aGVudGljYXRlZFJvdXRlUm91dGUKICAgIH0KICAgICcvX2F1dGhlbnRpY2F0ZWQvcG96YWptaWNlL25vdmEnOiB7CiAgICAgIGlkOiAnL19hdXRoZW50aWNhdGVkL3BvemFqbWljZS9ub3ZhJwogICAgICBwYXRoOiAnL3BvemFqbWljZS9ub3ZhJwogICAgICBmdWxsUGF0aDogJy9wb3pham1pY2Uvbm92YScKICAgICAgcHJlTG9hZGVyUm91dGU6IHR5cGVvZiBBdXRoZW50aWNhdGVkUG96YWptaWNlTm92YVJvdXRlSW1wb3J0CiAgICAgIHBhcmVudFJvdXRlOiB0eXBlb2YgQXV0aGVudGljYXRlZFJvdXRlUm91dGUKICAgIH0KICB9Cn0KCmludGVyZmFjZSBBdXRoZW50aWNhdGVkUm91dGVSb3V0ZUNoaWxkcmVuIHsKICBBdXRoZW50aWNhdGVkUHJvZmlsUm91dGU6IHR5cGVvZiBBdXRoZW50aWNhdGVkUHJvZmlsUm91dGUKICBBdXRoZW50aWNhdGVkQ2xhbm92aUlkUm91dGU6IHR5cGVvZiBBdXRoZW50aWNhdGVkQ2xhbm92aUlkUm91dGUKICBBdXRoZW50aWNhdGVkQ2xhbm92aU5vdmlSb3V0ZTogdHlwZW9mIEF1dGhlbnRpY2F0ZWRDbGFub3ZpTm92aVJvdXRlCiAgQXV0aGVudGljYXRlZFBvemFqbWljZU5vdmFSb3V0ZTogdHlwZW9mIEF1dGhlbnRpY2F0ZWRQb3pham1pY2VOb3ZhUm91dGUKICBBdXRoZW50aWNhdGVkQ2xhbm92aUluZGV4Um91dGU6IHR5cGVvZiBBdXRoZW50aWNhdGVkQ2xhbm92aUluZGV4Um91dGUKICBBdXRoZW50aWNhdGVkUG96YWptaWNlSW5kZXhSb3V0ZTogdHlwZW9mIEF1dGhlbnRpY2F0ZWRQb3pham1pY2VJbmRleFJvdXRlCn0KCmNvbnN0IEF1dGhlbnRpY2F0ZWRSb3V0ZVJvdXRlQ2hpbGRyZW46IEF1dGhlbnRpY2F0ZWRSb3V0ZVJvdXRlQ2hpbGRyZW4gPSB7CiAgQXV0aGVudGljYXRlZFByb2ZpbFJvdXRlOiBBdXRoZW50aWNhdGVkUHJvZmlsUm91dGUsCiAgQXV0aGVudGljYXRlZENsYW5vdmlJZFJvdXRlOiBBdXRoZW50aWNhdGVkQ2xhbm92aUlkUm91dGUsCiAgQXV0aGVudGljYXRlZENsYW5vdmlOb3ZpUm91dGU6IEF1dGhlbnRpY2F0ZWRDbGFub3ZpTm92aVJvdXRlLAogIEF1dGhlbnRpY2F0ZWRQb3pham1pY2VOb3ZhUm91dGU6IEF1dGhlbnRpY2F0ZWRQb3pham1pY2VOb3ZhUm91dGUsCiAgQXV0aGVudGljYXRlZENsYW5vdmlJbmRleFJvdXRlOiBBdXRoZW50aWNhdGVkQ2xhbm92aUluZGV4Um91dGUsCiAgQXV0aGVudGljYXRlZFBvemFqbWljZUluZGV4Um91dGU6IEF1dGhlbnRpY2F0ZWRQb3pham1pY2VJbmRleFJvdXRlLAp9Cgpjb25zdCBBdXRoZW50aWNhdGVkUm91dGVSb3V0ZVdpdGhDaGlsZHJlbiA9CiAgQXV0aGVudGljYXRlZFJvdXRlUm91dGUuX2FkZEZpbGVDaGlsZHJlbihBdXRoZW50aWNhdGVkUm91dGVSb3V0ZUNoaWxkcmVuKQoKY29uc3Qgcm9vdFJvdXRlQ2hpbGRyZW46IFJvb3RSb3V0ZUNoaWxkcmVuID0gewogIEluZGV4Um91dGU6IEluZGV4Um91dGUsCiAgQXV0aGVudGljYXRlZFJvdXRlUm91dGU6IEF1dGhlbnRpY2F0ZWRSb3V0ZVJvdXRlV2l0aENoaWxkcmVuLAogIFByaWphdmFSb3V0ZTogUHJpamF2YVJvdXRlLAogIFJlZ2lzdHJhY2lqYVJvdXRlOiBSZWdpc3RyYWNpamFSb3V0ZSwKfQpleHBvcnQgY29uc3Qgcm91dGVUcmVlID0gcm9vdFJvdXRlSW1wb3J0CiAgLl9hZGRGaWxlQ2hpbGRyZW4ocm9vdFJvdXRlQ2hpbGRyZW4pCiAgLl9hZGRGaWxlVHlwZXM8RmlsZVJvdXRlVHlwZXM+KCkKCmltcG9ydCB0eXBlIHsgZ2V0Um91dGVyIH0gZnJvbSAnLi9yb3V0ZXIudHN4JwppbXBvcnQgdHlwZSB7IHN0YXJ0SW5zdGFuY2UgfSBmcm9tICcuL3N0YXJ0LnRzJwpkZWNsYXJlIG1vZHVsZSAnQHRhbnN0YWNrL3JlYWN0LXN0YXJ0JyB7CiAgaW50ZXJmYWNlIFJlZ2lzdGVyIHsKICAgIHNzcjogdHJ1ZQogICAgcm91dGVyOiBBd2FpdGVkPFJldHVyblR5cGU8dHlwZW9mIGdldFJvdXRlcj4+CiAgICBjb25maWc6IEF3YWl0ZWQ8UmV0dXJuVHlwZTx0eXBlb2Ygc3RhcnRJbnN0YW5jZS5nZXRPcHRpb25zPj4KICB9Cn0K
+/* eslint-disable */
+
+// @ts-nocheck
+
+// noinspection JSUnusedGlobalSymbols
+
+// This file was automatically generated by TanStack Router.
+// You should NOT make any changes in this file as it will be overwritten.
+// Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
+
+import { Route as rootRouteImport } from './routes/__root'
+import { Route as IndexRouteImport } from './routes/index'
+import { Route as AuthenticatedRouteRouteImport } from './routes/_authenticated/route'
+import { Route as PrijavaRouteImport } from './routes/prijava'
+import { Route as RegistracijaRouteImport } from './routes/registracija'
+import { Route as AuthenticatedProfilRouteImport } from './routes/_authenticated/profil'
+import { Route as AuthenticatedClanoviIndexRouteImport } from './routes/_authenticated/clanovi.index'
+import { Route as AuthenticatedClanoviIdRouteImport } from './routes/_authenticated/clanovi.$id'
+import { Route as AuthenticatedClanoviNoviRouteImport } from './routes/_authenticated/clanovi.novi'
+import { Route as AuthenticatedPozajmiceIndexRouteImport } from './routes/_authenticated/pozajmice.index'
+import { Route as AuthenticatedPozajmiceNovaRouteImport } from './routes/_authenticated/pozajmice.nova'
+
+const IndexRoute = IndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AuthenticatedRouteRoute = AuthenticatedRouteRouteImport.update({
+  id: '/_authenticated',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PrijavaRoute = PrijavaRouteImport.update({
+  id: '/prijava',
+  path: '/prijava',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const RegistracijaRoute = RegistracijaRouteImport.update({
+  id: '/registracija',
+  path: '/registracija',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AuthenticatedProfilRoute = AuthenticatedProfilRouteImport.update({
+  id: '/profil',
+  path: '/profil',
+  getParentRoute: () => AuthenticatedRouteRoute,
+} as any)
+const AuthenticatedClanoviIndexRoute =
+  AuthenticatedClanoviIndexRouteImport.update({
+    id: '/clanovi/',
+    path: '/clanovi/',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
+const AuthenticatedClanoviIdRoute = AuthenticatedClanoviIdRouteImport.update({
+  id: '/clanovi/$id',
+  path: '/clanovi/$id',
+  getParentRoute: () => AuthenticatedRouteRoute,
+} as any)
+const AuthenticatedClanoviNoviRoute =
+  AuthenticatedClanoviNoviRouteImport.update({
+    id: '/clanovi/novi',
+    path: '/clanovi/novi',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
+const AuthenticatedPozajmiceIndexRoute =
+  AuthenticatedPozajmiceIndexRouteImport.update({
+    id: '/pozajmice/',
+    path: '/pozajmice/',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
+const AuthenticatedPozajmiceNovaRoute =
+  AuthenticatedPozajmiceNovaRouteImport.update({
+    id: '/pozajmice/nova',
+    path: '/pozajmice/nova',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
+
+export interface FileRoutesByFullPath {
+  '/': typeof IndexRoute
+  '/prijava': typeof PrijavaRoute
+  '/registracija': typeof RegistracijaRoute
+  '/profil': typeof AuthenticatedProfilRoute
+  '/clanovi/$id': typeof AuthenticatedClanoviIdRoute
+  '/clanovi/novi': typeof AuthenticatedClanoviNoviRoute
+  '/pozajmice/nova': typeof AuthenticatedPozajmiceNovaRoute
+  '/clanovi/': typeof AuthenticatedClanoviIndexRoute
+  '/pozajmice/': typeof AuthenticatedPozajmiceIndexRoute
+}
+export interface FileRoutesByTo {
+  '/': typeof IndexRoute
+  '/prijava': typeof PrijavaRoute
+  '/registracija': typeof RegistracijaRoute
+  '/profil': typeof AuthenticatedProfilRoute
+  '/clanovi/$id': typeof AuthenticatedClanoviIdRoute
+  '/clanovi/novi': typeof AuthenticatedClanoviNoviRoute
+  '/pozajmice/nova': typeof AuthenticatedPozajmiceNovaRoute
+  '/clanovi': typeof AuthenticatedClanoviIndexRoute
+  '/pozajmice': typeof AuthenticatedPozajmiceIndexRoute
+}
+export interface FileRoutesById {
+  __root__: typeof rootRouteImport
+  '/': typeof IndexRoute
+  '/_authenticated': typeof AuthenticatedRouteRouteWithChildren
+  '/prijava': typeof PrijavaRoute
+  '/registracija': typeof RegistracijaRoute
+  '/_authenticated/profil': typeof AuthenticatedProfilRoute
+  '/_authenticated/clanovi/$id': typeof AuthenticatedClanoviIdRoute
+  '/_authenticated/clanovi/novi': typeof AuthenticatedClanoviNoviRoute
+  '/_authenticated/pozajmice/nova': typeof AuthenticatedPozajmiceNovaRoute
+  '/_authenticated/clanovi/': typeof AuthenticatedClanoviIndexRoute
+  '/_authenticated/pozajmice/': typeof AuthenticatedPozajmiceIndexRoute
+}
+export interface FileRouteTypes {
+  fileRoutesByFullPath: FileRoutesByFullPath
+  fullPaths:
+    | '/'
+    | '/prijava'
+    | '/registracija'
+    | '/profil'
+    | '/clanovi/$id'
+    | '/clanovi/novi'
+    | '/pozajmice/nova'
+    | '/clanovi/'
+    | '/pozajmice/'
+  fileRoutesByTo: FileRoutesByTo
+  to:
+    | '/'
+    | '/prijava'
+    | '/registracija'
+    | '/profil'
+    | '/clanovi/$id'
+    | '/clanovi/novi'
+    | '/pozajmice/nova'
+    | '/clanovi'
+    | '/pozajmice'
+  id:
+    | '__root__'
+    | '/'
+    | '/_authenticated'
+    | '/prijava'
+    | '/registracija'
+    | '/_authenticated/profil'
+    | '/_authenticated/clanovi/$id'
+    | '/_authenticated/clanovi/novi'
+    | '/_authenticated/pozajmice/nova'
+    | '/_authenticated/clanovi/'
+    | '/_authenticated/pozajmice/'
+  fileRoutesById: FileRoutesById
+}
+export interface RootRouteChildren {
+  IndexRoute: typeof IndexRoute
+  AuthenticatedRouteRoute: typeof AuthenticatedRouteRouteWithChildren
+  PrijavaRoute: typeof PrijavaRoute
+  RegistracijaRoute: typeof RegistracijaRoute
+}
+
+declare module '@tanstack/react-router' {
+  interface FileRoutesByPath {
+    '/': {
+      id: '/'
+      path: '/'
+      fullPath: '/'
+      preLoaderRoute: typeof IndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/_authenticated': {
+      id: '/_authenticated'
+      path: ''
+      fullPath: '/'
+      preLoaderRoute: typeof AuthenticatedRouteRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/prijava': {
+      id: '/prijava'
+      path: '/prijava'
+      fullPath: '/prijava'
+      preLoaderRoute: typeof PrijavaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/registracija': {
+      id: '/registracija'
+      path: '/registracija'
+      fullPath: '/registracija'
+      preLoaderRoute: typeof RegistracijaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/_authenticated/profil': {
+      id: '/_authenticated/profil'
+      path: '/profil'
+      fullPath: '/profil'
+      preLoaderRoute: typeof AuthenticatedProfilRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/clanovi/': {
+      id: '/_authenticated/clanovi/'
+      path: '/clanovi'
+      fullPath: '/clanovi/'
+      preLoaderRoute: typeof AuthenticatedClanoviIndexRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/clanovi/$id': {
+      id: '/_authenticated/clanovi/$id'
+      path: '/clanovi/$id'
+      fullPath: '/clanovi/$id'
+      preLoaderRoute: typeof AuthenticatedClanoviIdRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/clanovi/novi': {
+      id: '/_authenticated/clanovi/novi'
+      path: '/clanovi/novi'
+      fullPath: '/clanovi/novi'
+      preLoaderRoute: typeof AuthenticatedClanoviNoviRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/pozajmice/': {
+      id: '/_authenticated/pozajmice/'
+      path: '/pozajmice'
+      fullPath: '/pozajmice/'
+      preLoaderRoute: typeof AuthenticatedPozajmiceIndexRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/pozajmice/nova': {
+      id: '/_authenticated/pozajmice/nova'
+      path: '/pozajmice/nova'
+      fullPath: '/pozajmice/nova'
+      preLoaderRoute: typeof AuthenticatedPozajmiceNovaRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+  }
+}
+
+interface AuthenticatedRouteRouteChildren {
+  AuthenticatedProfilRoute: typeof AuthenticatedProfilRoute
+  AuthenticatedClanoviIdRoute: typeof AuthenticatedClanoviIdRoute
+  AuthenticatedClanoviNoviRoute: typeof AuthenticatedClanoviNoviRoute
+  AuthenticatedPozajmiceNovaRoute: typeof AuthenticatedPozajmiceNovaRoute
+  AuthenticatedClanoviIndexRoute: typeof AuthenticatedClanoviIndexRoute
+  AuthenticatedPozajmiceIndexRoute: typeof AuthenticatedPozajmiceIndexRoute
+}
+
+const AuthenticatedRouteRouteChildren: AuthenticatedRouteRouteChildren = {
+  AuthenticatedProfilRoute: AuthenticatedProfilRoute,
+  AuthenticatedClanoviIdRoute: AuthenticatedClanoviIdRoute,
+  AuthenticatedClanoviNoviRoute: AuthenticatedClanoviNoviRoute,
+  AuthenticatedPozajmiceNovaRoute: AuthenticatedPozajmiceNovaRoute,
+  AuthenticatedClanoviIndexRoute: AuthenticatedClanoviIndexRoute,
+  AuthenticatedPozajmiceIndexRoute: AuthenticatedPozajmiceIndexRoute,
+}
+
+const AuthenticatedRouteRouteWithChildren =
+  AuthenticatedRouteRoute._addFileChildren(AuthenticatedRouteRouteChildren)
+
+const rootRouteChildren: RootRouteChildren = {
+  IndexRoute: IndexRoute,
+  AuthenticatedRouteRoute: AuthenticatedRouteRouteWithChildren,
+  PrijavaRoute: PrijavaRoute,
+  RegistracijaRoute: RegistracijaRoute,
+}
+export const routeTree = rootRouteImport
+  ._addFileChildren(rootRouteChildren)
+  ._addFileTypes<FileRouteTypes>()
+
+import type { getRouter } from './router.tsx'
+import type { startInstance } from './start.ts'
+declare module '@tanstack/react-start' {
+  interface Register {
+    ssr: true
+    router: Awaited<ReturnType<typeof getRouter>>
+    config: Awaited<ReturnType<typeof startInstance.getOptions>>
+  }
+}

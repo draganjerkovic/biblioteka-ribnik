@@ -1,1 +1,45 @@
-IyBCaWJsaW90ZWthIFJpYm5pawoKV2ViIGFwbGlrYWNpamEgemEgYmlibGlvdGVrYXJhOiBldmlkZW5jaWphIMSNbGFub3ZhLCBpemRhdmFuamEga25qaWdhLCByb2tvdmEgdnJhxIdhbmphIGkgdnJhxIdlbmloIGtuamlnYS4gU3Zha2kgYmlibGlvdGVrYXIgaW1hIHN2b2ogbmFsb2cgaSB2aWRpIHNhbW8gc3ZvamUgemFwaXNlLiDEjGxhbiBiaWJsaW90ZWtlIG5pamUga29yaXNuacSNa2kgbmFsb2cuCgoqKkFwbGlrYWNpamE6KiogaHR0cHM6Ly9yaWJuaWstcmVhZGluZy1yb29tLmxvdmFibGUuYXBwCgojIyBTdHJhbmljZQotIGAvYCDigJMgcG/EjWV0bmEgc3RyYW5pY2E7IHphIHByaWphdmxqZW5vZyBrb3Jpc25pa2EgcHJlZ2xlZCBha3Rpdm5paCwgcHJla29yYcSNZW5paCBpIHZyYcSHZW5paCBwb3pham1pY2EuCi0gYC9yZWdpc3RyYWNpamFgLCBgL3ByaWphdmFgIOKAkyByZWdpc3RyYWNpamEgaSBwcmlqYXZhIGUtbWFpbG9tIGkgbG96aW5rb20uCi0gYC9jbGFub3ZpYCDigJMgc3Bpc2FrIGkgcHJldHJhZ2EgxI1sYW5vdmE7IGAvY2xhbm92aS9ub3ZpYCDigJMgdXBpcyBub3ZvZyDEjWxhbmEuCi0gYC9jbGFub3ZpLzppZGAg4oCTIGRldGFsamkgxI1sYW5hLCBuamVnb3ZlIHBvemFqbWljZSBpIHZyYcSHYW5qZSBrbmppZ2UuCi0gYC9wb3pham1pY2VgIOKAkyBzcGlzYWsgcG96YWptaWNhIHMgcHJldHJhZ29tIGkgZmlsdGVyb20gc3RhdHVzYS4KLSBgL3BvemFqbWljZS9ub3ZhYCDigJMgaXpkYXZhbmplIGtuamlnZSAobmFzbG92LCBhdXRvciwgZGF0dW0gaXpkYXZhbmphIGkgcm9rKS4KLSBgL3Byb2ZpbGAg4oCTIHByb2ZpbCBiaWJsaW90ZWthcmEgaSBpem1qZW5hIHByaWthem5vZyBpbWVuYS4KCiMjIFRlaG5vbG9naWplClJlYWN0IDE5LCBUeXBlU2NyaXB0LCBUYW5TdGFjayBTdGFydCBpIFRhblN0YWNrIFJvdXRlciwgVGFuU3RhY2sgUXVlcnksIFN1cGFiYXNlIChQb3N0Z3JlU1FMIGJhemEgaSBBdXRoKSwgVGFpbHdpbmQgQ1NTIHY0LgoKIyMgUG9rcmV0YW5qZQpgYGBzaApidW4gaW5zdGFsbApidW4gcnVuIGRldgpgYGAKVGVzdG92aTogYGJ1bnggdml0ZXN0IHJ1bmAgIApQcm9kdWtjaWpza2kgYnVpbGQ6IGBidW4gcnVuIGJ1aWxkYAoKRGF0b3Rla2UgYC5lbnZgIGkgYC5lbnYucHJvZHVjdGlvbmAgc2FkcsW+ZSBzYW1vIGphdm5pIFN1cGFiYXNlIFVSTCBpIHB1Ymxpc2hhYmxlIGtsanXEjS4KCiMjIEJhemEgcG9kYXRha2EKLSBgbWVtYmVyc2Ag4oCTIMSNbGFub3ZpIGJpYmxpb3Rla2U6IGBpZGAsIGB1c2VyX2lkYCwgYGZ1bGxfbmFtZWAsIGBjcmVhdGVkX2F0YC4KLSBgbG9hbnNgIOKAkyBwb3pham1pY2U6IGBpZGAsIGB1c2VyX2lkYCwgYG1lbWJlcl9pZGAsIGBib29rX3RpdGxlYCwgYGF1dGhvcmAsIGBib3Jyb3dlZF9vbmAsIGBkdWVfb25gLCBgcmV0dXJuZWRfYXRgLCBgY3JlYXRlZF9hdGAuCi0gYHByb2ZpbGVzYCDigJMgcHJvZmlsIGJpYmxpb3Rla2FyYTogYGlkYCAodmV6YSBuYSBgYXV0aC51c2Vyc2ApLCBgZGlzcGxheV9uYW1lYCwgYGNyZWF0ZWRfYXRgLgoKU3ZlIHRhYmVsZSBpbWFqdSB1a2xqdcSNZW4gUkxTOiBrb3Jpc25payBtb8W+ZSDEjWl0YXRpIGkgdXBpc2l2YXRpIHNhbW8gc3ZvamUgemFwaXNlLiBLb2QgcG96YWptaWNlIHNlIG1vxb5lIG1pamVuamF0aSBzYW1vIGByZXR1cm5lZF9hdGAsIGkgdG8gamVkbm9tIChpeiBwcmF6bm8gdSBkYXR1bSB2cmHEh2FuamEpLiBCcmlzYW5qZSBuaWplIHByZWR2acSRZW5vLgoKUHJpcHJlbWEgYmF6ZTogdSBTUUwgRWRpdG9ydSBTdXBhYmFzZSBwcm9qZWt0YSBwb2tyZW51dGkgYGRiL2JpYmxpb3Rla2EtcmlibmlrLnNxbGAsIGEgemF0aW0gYGRiL3BvcHJhdmthLXVwaXNhLnNxbGAuIFNrcmlwdGUgZG9kYWp1IHNhbW8gb25vIMWhdG8gbmVkb3N0YWplIGkgbmUgZGlyYWp1IHBvc3RvamXEh2UgcG9kYXRrZS4KCiMjIFByYXZpbGEKLSBTdGF0dXMgcG96YWptaWNlOiAqKlZyYcSHZW5hKiogYWtvIHBvc3RvamkgZGF0dW0gdnJhxIdhbmphLCAqKlJvayBwcmVrb3JhxI1lbioqIGFrbyBqZSByb2sgcHJvxaFhbyAocG8gdnJlbWVudSBFdXJvcGUvU2FyYWpldm8pLCBpbmHEjWUgKipBa3Rpdm5hKiouCi0gSW1lIMSNbGFuYSAy4oCTMTAwIHpuYWtvdmEsIG5hc2xvdiBrbmppZ2UgMuKAkzE1MCwgYXV0b3IgZG8gMTIwIHpuYWtvdmEuCi0gUm9rIHZyYcSHYW5qYSBuZSBtb8W+ZSBiaXRpIHByaWplIGRhdHVtYSBpemRhdmFuamEuCi0gTG96aW5rYSBuYWptYW5qZSA4IHpuYWtvdmEgaSBwb3R2cmRhIG1vcmEgYml0aSBpc3RhLgoKIyMgT2JqYXZsaml2YW5qZQpVIFN1cGFiYXNlIHBvc3RhdmthbWEgKCoqQXV0aGVudGljYXRpb24g4oaSIFVSTCBDb25maWd1cmF0aW9uKiopIGFkcmVzYSBhcGxpa2FjaWplIGplIHVwaXNhbmEga2FvIFNpdGUgVVJMIGkgZG9kYXRhIHUgUmVkaXJlY3QgVVJMcywga2FrbyBiaSBsaW5rIHphIHBvdHZyZHUgZS1tYWlsYSB2b2RpbyBuYXphZCBuYSBhcGxpa2FjaWp1Lgo=
+# Biblioteka Ribnik
+
+Web aplikacija za bibliotekara: evidencija članova, izdavanja knjiga, rokova vraćanja i vraćenih knjiga. Svaki bibliotekar ima svoj nalog i vidi samo svoje zapise. Član biblioteke nije korisnički nalog.
+
+**Aplikacija:** https://ribnik-reading-room.lovable.app
+
+## Stranice
+- `/` – početna stranica; za prijavljenog korisnika pregled aktivnih, prekoračenih i vraćenih pozajmica.
+- `/registracija`, `/prijava` – registracija i prijava e-mailom i lozinkom.
+- `/clanovi` – spisak i pretraga članova; `/clanovi/novi` – upis novog člana.
+- `/clanovi/:id` – detalji člana, njegove pozajmice i vraćanje knjige.
+- `/pozajmice` – spisak pozajmica s pretragom i filterom statusa.
+- `/pozajmice/nova` – izdavanje knjige (naslov, autor, datum izdavanja i rok).
+- `/profil` – profil bibliotekara i izmjena prikaznog imena.
+
+## Tehnologije
+React 19, TypeScript, TanStack Start i TanStack Router, TanStack Query, Supabase (PostgreSQL baza i Auth), Tailwind CSS v4.
+
+## Pokretanje
+```sh
+bun install
+bun run dev
+```
+Testovi: `bunx vitest run`  
+Produkcijski build: `bun run build`
+
+Datoteke `.env` i `.env.production` sadrže samo javni Supabase URL i publishable ključ.
+
+## Baza podataka
+- `members` – članovi biblioteke: `id`, `user_id`, `full_name`, `created_at`.
+- `loans` – pozajmice: `id`, `user_id`, `member_id`, `book_title`, `author`, `borrowed_on`, `due_on`, `returned_at`, `created_at`.
+- `profiles` – profil bibliotekara: `id` (veza na `auth.users`), `display_name`, `created_at`.
+
+Sve tabele imaju uključen RLS: korisnik može čitati i upisivati samo svoje zapise. Kod pozajmice se može mijenjati samo `returned_at`, i to jednom (iz prazno u datum vraćanja). Brisanje nije predviđeno.
+
+Priprema baze: u SQL Editoru Supabase projekta pokrenuti `db/biblioteka-ribnik.sql`, a zatim `db/popravka-upisa.sql`. Skripte dodaju samo ono što nedostaje i ne diraju postojeće podatke.
+
+## Pravila
+- Status pozajmice: **Vraćena** ako postoji datum vraćanja, **Rok prekoračen** ako je rok prošao (po vremenu Europe/Sarajevo), inače **Aktivna**.
+- Ime člana 2–100 znakova, naslov knjige 2–150, autor do 120 znakova.
+- Rok vraćanja ne može biti prije datuma izdavanja.
+- Lozinka najmanje 8 znakova i potvrda mora biti ista.
+
+## Objavljivanje
+U Supabase postavkama (**Authentication → URL Configuration**) adresa aplikacije je upisana kao Site URL i dodata u Redirect URLs, kako bi link za potvrdu e-maila vodio nazad na aplikaciju.

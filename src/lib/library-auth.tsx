@@ -1,1 +1,5 @@
-aW1wb3J0IHsgY3JlYXRlQ29udGV4dCwgdXNlQ29udGV4dCB9IGZyb20gJ3JlYWN0JzsKaW1wb3J0IHR5cGUgeyBVc2VyIH0gZnJvbSAnQHN1cGFiYXNlL3N1cGFiYXNlLWpzJzsKZXhwb3J0IHR5cGUgTGlicmFyeUF1dGggPSB7IHVzZXI6IFVzZXIgfCBudWxsOyBsb2FkaW5nOiBib29sZWFuIH07CmV4cG9ydCBjb25zdCBBdXRoQ29udGV4dCA9IGNyZWF0ZUNvbnRleHQ8TGlicmFyeUF1dGg+KHsgdXNlcjogbnVsbCwgbG9hZGluZzogdHJ1ZSB9KTsKZXhwb3J0IGNvbnN0IHVzZUxpYnJhcnlBdXRoID0gKCkgPT4gdXNlQ29udGV4dChBdXRoQ29udGV4dCk7Cg==
+import { createContext, useContext } from 'react';
+import type { User } from '@supabase/supabase-js';
+export type LibraryAuth = { user: User | null; loading: boolean };
+export const AuthContext = createContext<LibraryAuth>({ user: null, loading: true });
+export const useLibraryAuth = () => useContext(AuthContext);

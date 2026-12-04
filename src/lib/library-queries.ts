@@ -1,1 +1,14 @@
-aW1wb3J0IHsgcXVlcnlPcHRpb25zIH0gZnJvbSAnQHRhbnN0YWNrL3JlYWN0LXF1ZXJ5JzsKaW1wb3J0IHsgbGlicmFyeUNsaWVudCB9IGZyb20gJy4vbGlicmFyeS1jbGllbnQnOwpleHBvcnQgY29uc3QgbWVtYmVyc09wdGlvbnMgPSAodXNlcklkOiBzdHJpbmcpID0+IHF1ZXJ5T3B0aW9ucyh7CiAgcXVlcnlLZXk6IFsnbWVtYmVycycsIHVzZXJJZF0sCiAgcXVlcnlGbjogYXN5bmMgKCkgPT4geyBjb25zdCB7IGRhdGEsIGVycm9yIH0gPSBhd2FpdCBsaWJyYXJ5Q2xpZW50LmZyb20oJ21lbWJlcnMnKS5zZWxlY3QoJyonKS5vcmRlcignY3JlYXRlZF9hdCcsIHsgYXNjZW5kaW5nOiBmYWxzZSB9KTsgaWYgKGVycm9yKSB0aHJvdyBlcnJvcjsgcmV0dXJuIGRhdGE7IH0sCn0pOwpleHBvcnQgY29uc3QgbG9hbnNPcHRpb25zID0gKHVzZXJJZDogc3RyaW5nKSA9PiBxdWVyeU9wdGlvbnMoewogIHF1ZXJ5S2V5OiBbJ2xvYW5zJywgdXNlcklkXSwKICBxdWVyeUZuOiBhc3luYyAoKSA9PiB7IGNvbnN0IHsgZGF0YSwgZXJyb3IgfSA9IGF3YWl0IGxpYnJhcnlDbGllbnQuZnJvbSgnbG9hbnMnKS5zZWxlY3QoJyonKS5vcmRlcignY3JlYXRlZF9hdCcsIHsgYXNjZW5kaW5nOiBmYWxzZSB9KTsgaWYgKGVycm9yKSB0aHJvdyBlcnJvcjsgcmV0dXJuIGRhdGE7IH0sCn0pOwpleHBvcnQgY29uc3QgcHJvZmlsZU9wdGlvbnMgPSAodXNlcklkOiBzdHJpbmcpID0+IHF1ZXJ5T3B0aW9ucyh7CiAgcXVlcnlLZXk6IFsncHJvZmlsZScsIHVzZXJJZF0sCiAgcXVlcnlGbjogYXN5bmMgKCkgPT4geyBjb25zdCB7IGRhdGEsIGVycm9yIH0gPSBhd2FpdCBsaWJyYXJ5Q2xpZW50LmZyb20oJ3Byb2ZpbGVzJykuc2VsZWN0KCcqJykuZXEoJ2lkJywgdXNlcklkKS5tYXliZVNpbmdsZSgpOyBpZiAoZXJyb3IpIHRocm93IGVycm9yOyByZXR1cm4gZGF0YTsgfSwKfSk7Cg==
+import { queryOptions } from '@tanstack/react-query';
+import { libraryClient } from './library-client';
+export const membersOptions = (userId: string) => queryOptions({
+  queryKey: ['members', userId],
+  queryFn: async () => { const { data, error } = await libraryClient.from('members').select('*').order('created_at', { ascending: false }); if (error) throw error; return data; },
+});
+export const loansOptions = (userId: string) => queryOptions({
+  queryKey: ['loans', userId],
+  queryFn: async () => { const { data, error } = await libraryClient.from('loans').select('*').order('created_at', { ascending: false }); if (error) throw error; return data; },
+});
+export const profileOptions = (userId: string) => queryOptions({
+  queryKey: ['profile', userId],
+  queryFn: async () => { const { data, error } = await libraryClient.from('profiles').select('*').eq('id', userId).maybeSingle(); if (error) throw error; return data; },
+});

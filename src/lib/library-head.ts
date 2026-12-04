@@ -1,1 +1,4 @@
-ZXhwb3J0IGZ1bmN0aW9uIGxpYnJhcnlIZWFkKHRpdGxlOiBzdHJpbmcsIGRlc2NyaXB0aW9uOiBzdHJpbmcpIHsKICBjb25zdCBmdWxsVGl0bGUgPSBgJHt0aXRsZX0gfCBCaWJsaW90ZWthIFJpYm5pa2A7CiAgcmV0dXJuIHsgbWV0YTogWyB7IHRpdGxlOiBmdWxsVGl0bGUgfSwgeyBuYW1lOiAnZGVzY3JpcHRpb24nLCBjb250ZW50OiBkZXNjcmlwdGlvbiB9LCB7IHByb3BlcnR5OiAnb2c6dGl0bGUnLCBjb250ZW50OiBmdWxsVGl0bGUgfSwgeyBwcm9wZXJ0eTogJ29nOmRlc2NyaXB0aW9uJywgY29udGVudDogZGVzY3JpcHRpb24gfSwgeyBwcm9wZXJ0eTogJ29nOnR5cGUnLCBjb250ZW50OiAnd2Vic2l0ZScgfSwgeyBuYW1lOiAndHdpdHRlcjpjYXJkJywgY29udGVudDogJ3N1bW1hcnlfbGFyZ2VfaW1hZ2UnIH0gXSB9Owp9Cg==
+export function libraryHead(title: string, description: string) {
+  const fullTitle = `${title} | Biblioteka Ribnik`;
+  return { meta: [ { title: fullTitle }, { name: 'description', content: description }, { property: 'og:title', content: fullTitle }, { property: 'og:description', content: description }, { property: 'og:type', content: 'website' }, { name: 'twitter:card', content: 'summary_large_image' } ] };
+}
